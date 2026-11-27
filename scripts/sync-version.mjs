@@ -31,7 +31,7 @@ const ROOT = resolve(__dirname, '..');
 const REPO = 'CredentAppDev/credent-website';
 
 // Files that carry version strings. Add new ones here if the site grows.
-const FILES = ['index.html', 'app/download.html', 'app/js/main.js'];
+const FILES = ['legacy.html', 'app/download.html', 'app/js/main.js'];
 
 const arg = (name) => {
   const i = process.argv.indexOf(`--${name}`);
@@ -141,10 +141,10 @@ async function main() {
     // Nothing could be CONFIRMED to carry a .dmg. Rather than guess, keep
     // whatever the site already points at — that version was verified the last
     // time this ran, and a stale-but-working download beats a fresh-looking
-    // 404. Read it from index.html so links AND the "vX beta" note stay in
+    // 404. Read it from legacy.html so links AND the "vX beta" note stay in
     // agreement; leaving macVersion null would let the general beta-note rule
     // relabel a link it isn't allowed to move.
-    const idx = join(ROOT, 'index.html');
+    const idx = join(ROOT, 'legacy.html');
     const onPage = existsSync(idx)
       ? (readFileSync(idx, 'utf8').match(/Credent-(\d+\.\d+\.\d+)-arm64\.dmg/) || [])[1]
       : null;

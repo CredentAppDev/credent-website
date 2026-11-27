@@ -1,912 +1,205 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GH">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<meta name="theme-color" content="#050507" />
-<meta name="apple-mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-<meta name="apple-mobile-web-app-title" content="Credent" />
-<meta name="mobile-web-app-capable" content="yes" />
-<meta name="format-detection" content="telephone=no" />
-<title>Credent — Africa's Future, Built in Code</title>
-<link rel="canonical" href="https://credentgh.com/" />
-<meta name="description" content="Credent Company Limited — Robotics &amp; AI for industry and education. Two divisions, one mission: the Robotics Education Division builds Africa's next innovators in schools, and the Industrial Division brings Emrys-powered AI training and automation to the workforce." />
-<meta name="author" content="Ernest Owoahene Acheampong" />
-<meta name="creator" content="Ernest Owoahene Acheampong" />
-<meta name="developer" content="Ernest Owoahene Acheampong" />
-<meta name="publisher" content="Credent Company Limited" />
-<meta property="og:title" content="Credent — Africa's Future, Built in Code" />
-<meta property="og:description" content="Africa's number one hub for AI and Robotics education. Building the next generation of innovators." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://credentgh.com/" />
-<link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
-<link rel="apple-touch-icon" href="assets/logo.svg" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=10" />
-<link rel="stylesheet" href="divisions.css?v=3" />
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://credentgh.com/#organization",
-      "name": "Credent Company Limited",
-      "alternateName": "Credent",
-      "url": "https://credentgh.com/",
-      "logo": "https://credentgh.com/assets/logo.svg",
-      "telephone": "+233240870067",
-      "areaServed": { "@type": "Country", "name": "Ghana" },
-      "address": { "@type": "PostalAddress", "addressCountry": "GH" },
-      "knowsAbout": [
-        "Robotics engineering",
-        "Custom robotics design and fabrication",
-        "Printed circuit board design",
-        "PCB fabrication and assembly",
-        "Embedded systems and firmware",
-        "Industrial automation",
-        "Artificial intelligence",
-        "Robotics and coding education"
-      ],
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+233240870067",
-          "contactType": "sales",
-          "areaServed": "GH",
-          "availableLanguage": ["en"]
-        }
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Credent engineering and education services",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Custom PCB design and fabrication",
-              "serviceType": "Printed circuit board design and manufacturing",
-              "provider": { "@id": "https://credentgh.com/#organization" },
-              "areaServed": { "@type": "Country", "name": "Ghana" },
-              "description": "Printed circuit boards designed and built in-house — schematic capture, board layout, fabrication and assembly for products, prototypes and teaching hardware."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Custom robotics design and build",
-              "serviceType": "Bespoke robotics engineering",
-              "provider": { "@id": "https://credentgh.com/#organization" },
-              "areaServed": { "@type": "Country", "name": "Ghana" },
-              "description": "Robots designed to a brief and built end to end — mechanical design, custom electronics, embedded firmware and control software, from one-off prototypes to production units."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Industrial automation and machine interfaces",
-              "serviceType": "Industrial automation",
-              "provider": { "@id": "https://credentgh.com/#organization" },
-              "areaServed": { "@type": "Country", "name": "Ghana" },
-              "description": "Automation for industry, including Emrys-powered voice-controlled machine interfaces and workforce training on the systems installed."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Robotics and coding education programme",
-              "serviceType": "STEM education",
-              "provider": { "@id": "https://credentgh.com/#organization" },
-              "areaServed": { "@type": "Country", "name": "Ghana" },
-              "description": "Embedded systems, robotics and coding taught in Ghanaian schools by certified instructors. Students learn with Emrys, our AI teaching assistant, which teaches from the school’s own approved course material and coaches through assignments rather than completing them, and with a 3D build environment for designing and assembling robotics before working with physical hardware."
-            }
-          }
-        ]
-      },
-      "founder": {
-        "@id": "https://credentgh.com/#ernest-owoahene-acheampong"
-      },
-      "employee": [
-        {
-          "@id": "https://credentgh.com/#adjei-mensah"
-        }
-      ],
-      "department": [
-        {
-          "@type": "Organization",
-          "@id": "https://credentgh.com/education.html#division",
-          "name": "Credent Robotics Education Division",
-          "url": "https://credentgh.com/education.html",
-          "description": "A progressive robotics and embedded systems journey from first principles to a defended capstone build — certified instructors, Emrys AI on every machine, and a QR-verifiable certificate."
-        },
-        {
-          "@type": "Organization",
-          "@id": "https://credentgh.com/industrial.html#division",
-          "name": "Credent Industrial Division",
-          "url": "https://credentgh.com/industrial.html",
-          "description": "Emrys-powered workforce training, robotics and automation, and voice-controlled machine interfaces for industry."
-        }
-      ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://credentgh.com/#ernest-owoahene-acheampong",
-      "name": "Ernest Owoahene Acheampong",
-      "jobTitle": "Founder, CEO and Developer",
-      "worksFor": {
-        "@id": "https://credentgh.com/#organization"
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://credentgh.com/#adjei-mensah",
-      "name": "Mr. Adjei Mensah",
-      "jobTitle": "Director of Financial and Logistics",
-      "worksFor": {
-        "@id": "https://credentgh.com/#organization"
-      }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://credentgh.com/#website",
-      "url": "https://credentgh.com/",
-      "name": "Credent",
-      "creator": {
-        "@id": "https://credentgh.com/#ernest-owoahene-acheampong"
-      },
-      "publisher": {
-        "@id": "https://credentgh.com/#organization"
-      }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://credentgh.com/#webpage",
-      "url": "https://credentgh.com/",
-      "name": "Credent - Africa's Future, Built in Code",
-      "isPartOf": {
-        "@id": "https://credentgh.com/#website"
-      },
-      "author": {
-        "@id": "https://credentgh.com/#ernest-owoahene-acheampong"
-      }
-    }
-  ]
-}
-</script>
-
-<!-- The app itself. The Organization graph above describes the COMPANY, which
-     left search engines with no description of what the software actually does
-     — so results showed the brand and nothing about the product. SoftwareApplication
-     is the schema Google reads for a downloadable app, and FAQPage is what can
-     surface "how does it work" answers directly on the results page. -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "@id": "https://credentgh.com/#credent-app",
-  "name": "Credent",
-  "alternateName": "Credent Desktop",
-  "applicationCategory": "EducationalApplication",
-  "applicationSubCategory": "AI Learning Assistant",
-  "operatingSystem": "Windows 10, Windows 11, macOS",
-  "softwareVersion": "1.6.32",
-  "url": "https://credentgh.com/",
-  "downloadUrl": "https://credentgh.com/#download",
-  "installUrl": "https://credentgh.com/#download",
-  "publisher": { "@id": "https://credentgh.com/#organization" },
-  "author": { "@id": "https://credentgh.com/#ernest-owoahene-acheampong" },
-  "inLanguage": "en",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "GHS",
-    "availability": "https://schema.org/InStock",
-    "description": "Free to download. School programmes are licensed per institution."
-  },
-  "description": "Credent is a desktop classroom for robotics and coding. Emrys, its AI teaching assistant, teaches strictly from the school's own approved course material, runs live lessons, coaches students through homework without doing it for them, and gives teachers progress records for every learner.",
-  "featureList": [
-    "Emrys AI tutor that teaches only from the school's approved course material, not from the open internet",
-    "Live teaching mode with slides Emrys presents and narrates lesson by lesson",
-    "Assignments linked to a course project and a specific day of its roadmap",
-    "Homework coaching that guides a student to the answer and refuses to write the submission",
-    "Teachers and students attach PDFs, photos and files to assignments",
-    "Group video and audio calls built in, for remote and hybrid classes",
-    "Screen sharing with remote control so a teacher can guide a learner's machine",
-    "Per-class conversation history, so each class keeps its own transcript",
-    "Progress records, analytics and a class leaderboard scored from real activity",
-    "Progressive robotics, embedded systems and coding curriculum for schools"
-  ]
-}
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is Credent?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Credent is a desktop application that turns a school's robotics and coding programme into a guided classroom. Teachers run lessons, set assignments and track progress; students learn with Emrys, an AI teaching assistant that works from the school's own course material."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does Emrys, the AI assistant, work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Emrys is given the school's approved course content and teaches from that material rather than from the open internet, so answers stay inside the syllabus a teacher has signed off. It reads the whole course roadmap, so it knows what was taught previously and what is coming next, and it answers in the context of the class and project a student is working on."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Will the AI just do a student's homework for them?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Assignment help is deliberately built to coach rather than complete. Emrys explains the idea, points to the relevant lesson and asks guiding questions, but it will not produce the work a student is meant to hand in — after reading its reply the student still has the task left to do."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who is Credent for?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Schools running the Credent robotics, embedded systems and coding curriculum, and their teachers and students. The Industrial Division separately provides Emrys-powered workforce training, automation and voice-controlled machine interfaces."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What do I need to run Credent?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A Windows 10 or 11 PC, or a Mac. The app is a free download and updates itself automatically. Signing in requires an account issued by your school or by Credent."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does it work for remote or hybrid classes?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Group video and audio calls are built in, and a teacher can share their screen or take guided remote control of a learner's machine to walk them through a step."
-      }
-    }
-  ]
-}
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1020">
+  <meta name="description" content="Credent Voice is an AI phone agent that answers calls and helps customers in multiple languages, with up to five calls at once.">
+  <title>Credent Technologies | Credent Voice</title>
+  <link rel="canonical" href="https://credentgh.com/">
+  <link rel="icon" href="assets/voice-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="voice.css">
+  <script src="voice.js" defer></script>
 </head>
 <body>
-
-<!-- ============== PRELOADER ============== -->
-<div class="preloader" id="preloader">
-  <div class="preloader-inner">
-    <svg class="preloader-logo" viewBox="0 0 367 264" xmlns="http://www.w3.org/2000/svg">
-      <g opacity="0.9">
-        <path d="M181.825 41.1158C279.099 27.1377 299.334 46.3597 313.697 99.031C329.172 155.78 271.069 205.519 271.069 205.519C420.157 157.289 396.447 -27.7336 180.223 4.05489" fill="#00FFFF"/>
-        <path d="M181.54 39.5489L226.702 38.4318L228.154 39.2162C240.467 177.271 183.541 189.178 183.541 189.178L181.54 39.5957Z" fill="#FF00FF"/>
-        <path d="M270.64 244.263C374.422 231.282 365.895 106.045 365.895 106.045C365.895 106.045 361.248 204.283 228.555 210.397" fill="#FF00FF"/>
-        <path d="M159.45 2.53469L159.334 36.5376C159.334 36.5376 36.0662 5.59533 60.5139 142.691C73.6365 216.279 176.51 251.274 229.114 134.505C229.114 134.505 200.03 293.315 82.1752 257.057C-18.4778 226.091 -57.916 -19.5885 159.45 2.53469Z" fill="#FF00FF" stroke="#010805" stroke-width="2.2563"/>
-      </g>
-    </svg>
-    <div class="preloader-bar"><span></span></div>
-    <div class="preloader-text">CREDENT // INITIALIZING</div>
-  </div>
-</div>
-
-<!-- ============== CUSTOM CURSOR ============== -->
-<div class="cursor" id="cursor"></div>
-<div class="cursor-dot" id="cursorDot"></div>
-
-<!-- ============== NAV ============== -->
-<header class="nav" id="nav">
-  <a href="#hero" class="nav-logo" data-cursor="hover">
-    <img src="assets/logo.svg" alt="Credent" />
-    <span>CREDENT</span>
-  </a>
-  <nav class="nav-links">
-    <a href="#divisions" data-cursor="hover">Divisions</a>
-    <a href="education.html" data-cursor="hover">Education</a>
-    <a href="industrial.html" data-cursor="hover">Industrial</a>
-    <a href="#voice-engine" data-cursor="hover">Voice Engine</a>
-    <a href="#founders" data-cursor="hover">Leadership</a>
-    <a href="/twi-review/" data-cursor="hover">Twi Review Pilot</a>
-    <a href="#download" data-cursor="hover">Download App</a>
-    <a href="#contact" data-cursor="hover">Contact</a>
-  </nav>
-  <a href="#demo" class="nav-cta" data-cursor="hover">
-    <span>Request Demo</span>
-    <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </a>
-  <button class="nav-burger" id="navBurger" aria-label="Menu"><span></span><span></span></button>
-</header>
-
-<!-- ============== HERO ============== -->
-<section class="hero" id="hero">
-  <video class="hero-video" autoplay muted loop playsinline>
-    <source src="assets/videos/starting.mp4" type="video/mp4" />
-  </video>
-  <div class="hero-overlay"></div>
-  <canvas class="hero-earth" id="heroEarth"></canvas>
-  <div class="hero-grid"></div>
-
-  <div class="hero-content">
-    <div class="hero-tag">
-      <span class="dot"></span>
-      <span>AFRICA · AI · ROBOTICS · EDUCATION · INDUSTRY</span>
-    </div>
-    <h1 class="hero-title">
-      <span class="hero-line"><span class="hero-word">The</span> <span class="hero-word">future</span> <span class="hero-word">is</span></span>
-      <span class="hero-line"><span class="hero-word gradient">built</span> <span class="hero-word gradient">in</span> <span class="hero-word gradient">code.</span></span>
-    </h1>
-    <div class="hero-vapor">
-      <canvas id="vaporCanvas"></canvas>
-    </div>
-    <p class="hero-sub">
-      Credent is Africa's hub for Robotics and Artificial Intelligence — one company, two arms.
-      The <strong>Education Division</strong> builds the next generation of innovators in schools,
-      and the <strong>Industrial Division</strong> brings intelligent training and automation to the workforce.
-    </p>
-    <div class="hero-cta">
-      <a href="education.html" class="btn btn-primary" data-cursor="hover">
-        <span>Explore Education</span>
-        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
-      <a href="industrial.html" class="btn btn-ghost" data-cursor="hover">
-        <span>Explore Industrial</span>
-      </a>
-    </div>
-    <div class="hero-stats">
-      <div class="stat"><span class="stat-num" data-count="2">0</span><span class="stat-suf"></span><span class="stat-lbl">Divisions · One Mission</span></div>
-      <div class="stat"><span class="stat-num" data-count="1">0</span><span class="stat-suf">AI</span><span class="stat-lbl">Emrys — the Agent that Teaches</span></div>
-      <div class="stat"><span class="stat-num" data-count="100">0</span><span class="stat-suf">%</span><span class="stat-lbl">Certified Instructors</span></div>
-    </div>
-  </div>
-
-  <div class="hero-scroll">
-    <div class="hero-scroll-line"></div>
-    <span>SCROLL TO EXPLORE</span>
-  </div>
-
-  <!-- Marquee -->
-  <div class="marquee">
-    <div class="marquee-track">
-      <span>· INNOVATION</span><span>· ROBOTICS</span><span>· AI</span><span>· FUTURE</span><span>· AFRICA</span>
-      <span>· INNOVATION</span><span>· ROBOTICS</span><span>· AI</span><span>· FUTURE</span><span>· AFRICA</span>
-      <span>· INNOVATION</span><span>· ROBOTICS</span><span>· AI</span><span>· FUTURE</span><span>· AFRICA</span>
-    </div>
-  </div>
-</section>
-
-<!-- ============== DIVISIONS ============== -->
-<section class="divisions" id="divisions">
-  <div class="section-tag"><span>01</span><span>OUR DIVISIONS</span></div>
-  <h2 class="divisions-title"><span class="reveal-text">One company. <em>Two arms.</em></span></h2>
-  <p class="divisions-lead">
-    The same agent that teaches a child to code is built to train an operator on the floor.
-    Choose your world — the classroom or the factory — and Credent meets you there.
-  </p>
-
-  <div class="divisions-stage">
-    <!-- Education -->
-    <a href="education.html" class="division-panel edu" data-cursor="hover" aria-label="Explore the Credent Robotics Education Division">
-      <div class="division-media"><img src="assets/images/instructor.jpeg" alt="A certified Credent instructor teaching robotics in a classroom" loading="lazy" decoding="async" /></div>
-      <div class="division-scrim"></div>
-      <span class="division-eyebrow">Division 01 · Schools</span>
-      <h3 class="division-name">Robotics Education Division</h3>
-      <p class="division-desc">
-        A progressive robotics &amp; coding journey from first principles to capstone — certified instructors,
-        Emrys AI on every machine, and a QR-verifiable certificate at the end.
-      </p>
-      <div class="division-chips">
-        <span>Foundation → capstone</span><span>Certified instructors</span><span>Emrys AI tutor</span><span>QR certificate</span>
-      </div>
-      <span class="division-cta">Enter the classroom
-        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </span>
-    </a>
-
-    <!-- Industrial -->
-    <a href="industrial.html" class="division-panel ind" data-cursor="hover" aria-label="Explore the Credent Industrial Division">
-      <div class="division-art"></div>
-      <div class="division-scrim"></div>
-      <span class="division-eyebrow">Division 02 · Industry</span>
-      <h3 class="division-name">Industrial Division</h3>
-      <p class="division-desc">
-        Emrys trains operators on real machines, step by step — and Credent's voice engine
-        and robotics stack bring intelligent automation to the production floor.
-      </p>
-      <div class="division-chips">
-        <span>Workforce AI training</span><span>Robotics &amp; automation</span><span>Voice-controlled machines</span><span>Beta partnerships</span>
-      </div>
-      <span class="division-cta">Enter the floor
-        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </span>
-    </a>
-  </div>
-</section>
-
-<!-- ============== ABOUT ============== -->
-<section class="about" id="about">
-  <div class="section-tag"><span>02</span><span>ABOUT CREDENT</span></div>
-  <div class="about-grid">
-    <div class="about-text">
-      <h2 class="reveal-text">A hub built for <em>Africa's</em> next generation of innovators.</h2>
-      <p class="reveal-text">
-        Credent Company Limited was created to be Africa's number one answer in the field of
-        Artificial Intelligence and Robotics. It represents a hub for Africa's advanced science,
-        technology, and innovation — driven through modernized and practical educational systems.
-      </p>
-      <p class="reveal-text">
-        Credent operates through two flagship arms: the <strong>Credent Robotics Education
-        Division</strong>, carrying schools from first principles to capstone, and the <strong>Credent
-        Industrial Division</strong>, carrying the same intelligence onto the training floor.
-      </p>
-      <div class="about-bullets">
-        <div class="about-bullet" data-cursor="hover">
-          <div class="bullet-num">01</div>
-          <div><h4>Education Division</h4><p>Hands-on labs, real robots, real code — in schools.</p></div>
-        </div>
-        <div class="about-bullet" data-cursor="hover">
-          <div class="bullet-num">02</div>
-          <div><h4>Industrial Division</h4><p>Emrys-guided workforce training and automation.</p></div>
-        </div>
-        <div class="about-bullet" data-cursor="hover">
-          <div class="bullet-num">03</div>
-          <div><h4>Pan-African Vision</h4><p>Built in Ghana for the entire continent.</p></div>
-        </div>
-      </div>
-    </div>
-    <div class="about-visual">
-      <div class="visual-frame">
-        <video autoplay muted loop playsinline>
-          <source src="assets/videos/teaching.mp4" type="video/mp4" />
-        </video>
-        <div class="visual-frame-glow"></div>
-      </div>
-      <div class="visual-tag">
-        <span>Credent Robotics Education Division</span>
-        <div class="pulse"></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============== VISION & MISSION ============== -->
-<section class="vision" id="vision">
-  <video class="vision-bg" autoplay muted loop playsinline>
-    <source src="assets/videos/house-learning.mp4" type="video/mp4" />
-  </video>
-  <div class="vision-overlay"></div>
-
-  <div class="section-tag light"><span>03</span><span>VISION &amp; MISSION</span></div>
-
-  <div class="vision-grid">
-    <article class="vision-card" data-cursor="hover">
-      <div class="vision-card-num">VISION</div>
-      <h3>To empower Africa's educational and industrial sectors through innovations and technological mechanisms and systems of operation in this 21st century.</h3>
-      <div class="vision-card-bar"></div>
-    </article>
-    <article class="vision-card" data-cursor="hover">
-      <div class="vision-card-num">MISSION</div>
-      <h3>Credent represents the hub of Africa's sophisticated sciences, technology, and innovations through modernized pragmatic education and industrial systems.</h3>
-      <div class="vision-card-bar"></div>
-    </article>
-  </div>
-</section>
-
-<!-- ============== SERVICES ============== -->
-<section class="services" id="services">
-  <div class="section-tag"><span>04</span><span>WHAT WE OFFER · EDUCATION DIVISION</span></div>
-  <h2 class="services-title">
-    <span class="reveal-text">Built for schools.</span>
-    <span class="reveal-text">Designed for the <em>future</em>.</span>
-  </h2>
-
-  <div class="services-grid">
-    <article class="service-card" data-cursor="hover">
-      <div class="service-img"><img src="assets/images/cfo.jpeg" alt="Investment & Legacy" loading="lazy" decoding="async" /></div>
-      <div class="service-body">
-        <span class="service-num">01</span>
-        <h3>Investment in Legacy</h3>
-        <p>"The school that invests in this program today is not just adding a subject to its timetable. It is building a legacy. And legacies are what define an institution's reputation for generations."</p>
-        <span class="service-attr">— Mr. Emmanuel Osei Aborah, Executive Director</span>
-      </div>
-    </article>
-
-    <article class="service-card" data-cursor="hover">
-      <div class="service-img"><img src="assets/images/cxo.jpeg" alt="Child Empowerment" loading="lazy" decoding="async" /></div>
-      <div class="service-body">
-        <span class="service-num">02</span>
-        <h3>Empowering the Builder</h3>
-        <p>"Credent Robotics Education Division does not just teach children about machines — it teaches them that they are capable of building things that matter. And a child who genuinely believes that will change the world."</p>
-        <span class="service-attr">— Mr. Adjei Mensah, Director of Financial and Logistics</span>
-      </div>
-    </article>
-
-    <article class="service-card" data-cursor="hover">
-      <div class="service-img"><img src="assets/images/instructor.jpeg" alt="Qualified Instructors" loading="lazy" decoding="async" /></div>
-      <div class="service-body">
-        <span class="service-num">03</span>
-        <h3>Qualified Instructors</h3>
-        <p>Every class session is delivered by a certified instructor. All of our instructors hold a university degree or higher qualification — trained, vetted, and continuously upskilled.</p>
-        <span class="service-attr">— 100% certified faculty</span>
-      </div>
-    </article>
-
-    <article class="service-card service-card-feature" data-cursor="hover">
-      <div class="service-img"><img src="assets/images/certificate.jpeg" alt="Credent Certificate" loading="lazy" decoding="async" /></div>
-      <div class="service-body">
-        <span class="service-num">04</span>
-        <h3>The Credent Certificate</h3>
-        <p>When a student completes the full journey — from the first stage all the way through the capstone — they receive a Credent Robotics &amp; Coding Certificate. Every certificate carries a unique QR code. Any school, university, employer, or scholarship committee can scan it and instantly verify authenticity.</p>
-        <div class="qr-mock">
-          <div class="qr-pattern"></div>
-          <span>SCAN TO VERIFY</span>
-        </div>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- ============== FOUNDERS ============== -->
-<section class="founders" id="founders">
-  <div class="section-tag"><span>05</span><span>LEADERSHIP</span></div>
-  <h2 class="founders-title"><span class="reveal-text">The minds behind Credent.</span></h2>
-
-  <div class="founders-grid">
-    <article class="founder-card" data-cursor="hover">
-      <div class="founder-img"><img src="assets/images/cfo.jpeg" alt="Emmanuel Osei Aborah" loading="lazy" decoding="async" /></div>
-      <div class="founder-info">
-        <span class="founder-role">Executive Director</span>
-        <h3>Mr. Emmanuel Osei Aborah</h3>
-        <p>"The school that invests in this program today is not just adding a subject to its timetable — it is building a legacy."</p>
-      </div>
-    </article>
-
-    <article class="founder-card" data-cursor="hover">
-      <div class="founder-img"><img src="assets/images/cxo.jpeg" alt="Adjei Mensah" loading="lazy" decoding="async" /></div>
-      <div class="founder-info">
-        <span class="founder-role">Director of Financial and Logistics</span>
-        <h3>Mr. Adjei Mensah</h3>
-        <p>"We don't just teach children about machines. We teach them they are capable of building things that matter."</p>
-      </div>
-    </article>
-
-    <article class="founder-card" data-cursor="hover">
-      <div class="founder-img"><img src="assets/images/founder.jpeg" alt="Ernest Owoahene Acheampong, Founder of Credent" loading="lazy" decoding="async" /></div>
-      <div class="founder-info">
-        <span class="founder-role">Founder, CEO &amp; Developer</span>
-        <h3>Ernest Owoahene Acheampong</h3>
-        <p>"Africa will not wait for the future to arrive — we are building it, one student, one robot, one line of code at a time."</p>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- ============== TESTIMONIALS ============== -->
-<section class="testimonials" id="testimonials">
-  <div class="section-tag light"><span>06</span><span>VOICES OF THE FUTURE</span></div>
-  <h2 class="testimonials-title">
-    <span class="reveal-text">The world's leaders agree:</span>
-    <span class="reveal-text gradient">the AI generation starts now.</span>
-  </h2>
-
-  <div class="testimonials-stage">
-    <div class="testimonials-images" id="testiImages"></div>
-    <div class="testimonials-text">
-      <div class="testi-quote-mark">"</div>
-      <p class="testi-quote" id="testiQuote"></p>
-      <div class="testi-meta">
-        <h4 id="testiName"></h4>
-        <span id="testiRole"></span>
-      </div>
-      <div class="testi-controls">
-        <button class="testi-btn" id="testiPrev" data-cursor="hover" aria-label="Previous">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M19 12H5m7 7-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <span class="testi-progress"><span id="testiProgressBar"></span></span>
-        <button class="testi-btn" id="testiNext" data-cursor="hover" aria-label="Next">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============== PROGRAMS GALLERY ============== -->
-<section class="gallery" id="gallery">
-  <div class="section-tag"><span>07</span><span>LEARNING IN ACTION</span></div>
-  <h2 class="gallery-title"><span class="reveal-text">Where the next innovators are made.</span></h2>
-
-  <div class="gallery-stage" id="galleryStage">
-    <!-- cards generated by JS -->
-  </div>
-  <p class="gallery-hint">Drag · Hover · Explore</p>
-</section>
-
-<!-- ============== VOICE ENGINE FEATURE ============== -->
-<style>@media (max-width:820px){.voice-feature > div{grid-template-columns:1fr !important;}}</style>
-<section class="voice-feature" id="voice-engine" style="position:relative;padding:clamp(70px,9vw,120px) clamp(20px,6vw,90px);overflow:hidden;">
-  <div class="section-tag"><span>08</span><span>CREDENT VOICE ENGINE</span></div>
-  <div style="display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,70px);align-items:center;max-width:1200px;margin:24px auto 0;">
-    <div>
-      <h2 style="font-family:'Space Grotesk',sans-serif;font-size:clamp(1.9rem,4.4vw,3.2rem);line-height:1.08;letter-spacing:-.01em;margin-bottom:18px;">
-        Talk to <em style="font-style:italic;">Mino</em>. It listens, thinks, and
-        <span style="background:linear-gradient(120deg,#33EBFF,#0087D1 35%,#6C5CE7 65%,#FF00FF);-webkit-background-clip:text;background-clip:text;color:transparent;">speaks back</span>.
-      </h2>
-      <p style="color:#9aa3c0;font-size:clamp(1rem,1.4vw,1.12rem);line-height:1.6;max-width:46ch;margin-bottom:22px;">
-        Mino is Credent’s own voice device. Your speech is detected, transcribed,
-        understood by <strong style="color:#eef1fb;">Emrys</strong> — the AI teacher —
-        and spoken back, all on Credent’s own engine. Explore the full pipeline in 3D.
-      </p>
-      <p style="color:#9aa3c0;font-size:clamp(.95rem,1.3vw,1.05rem);line-height:1.6;max-width:46ch;margin-bottom:22px;">
-        🤖 <strong style="color:#eef1fb;">Build your own voice robot.</strong> Makers can take the
-        firmware and add their own hardware — say <em style="color:#bfe9ff;">“turn left”</em> and the robot turns left,
-        <em style="color:#bfe9ff;">“lights on”</em> and it lights up. Emrys is the brain; you add the body.
-        <a href="mino-release.html" style="color:#33EBFF;text-decoration:none;font-weight:600;white-space:nowrap;">Read more →</a>
-      </p>
-      <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;">
-        <a href="voice-demo.html" style="display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:#04111a;background:linear-gradient(120deg,#33EBFF,#0087D1 40%,#6C5CE7);border-radius:14px;padding:14px 22px;text-decoration:none;box-shadow:0 12px 34px rgba(51,235,255,.25);">
-          Explore the voice engine
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="icon-arrow-down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
+    <symbol id="icon-wave" viewBox="0 0 24 24"><path d="M4 10v4m4-7v10m4-13v16m4-13v10m4-7v4"/></symbol>
+    <symbol id="icon-language" viewBox="0 0 24 24"><path d="M12 16H8l-4 4v-4H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v4M6 8h8m-8 4h4m3 8 4-9 4 9m-7-3h6"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M21 17.5v2a1.5 1.5 0 0 1-1.6 1.5A18 18 0 0 1 3 4.6 1.5 1.5 0 0 1 4.5 3h2A1.5 1.5 0 0 1 8 4.2l.7 3a1.5 1.5 0 0 1-.4 1.4L7 10a14 14 0 0 0 7 7l1.4-1.3a1.5 1.5 0 0 1 1.4-.4l3 .7a1.5 1.5 0 0 1 1.2 1.5Z"/></symbol>
+    <symbol id="icon-callers" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2m1-15a3 3 0 0 1 0 6m2 3a4 4 0 0 1 3 4v2"/></symbol>
+    <symbol id="icon-link" viewBox="0 0 24 24"><path d="m10 13 4-4m-6 7-1 1a3 3 0 0 1-4-4l5-5a3 3 0 0 1 4 0m0 8a3 3 0 0 0 4 0l5-5a3 3 0 0 0-4-4l-1 1"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="m12 22 4-2.5a8 8 0 0 0 4-7V5l-8-3-8 3v7.5a8 8 0 0 0 4 7L12 22Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="icon-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M12 7.5h5m-5 9h5"/></symbol>
+    <symbol id="icon-microphone" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3m-3 0h6"/></symbol>
+    <symbol id="icon-conversation" viewBox="0 0 24 24"><path d="M8 8h8m-8 4h5M4 5h16v11H9l-5 4Z"/></symbol>
+    <symbol id="icon-speaker" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="icon-package" viewBox="0 0 24 24"><path d="m12 3 9 4.5v9L12 21l-9-4.5v-9L12 3Zm-9 4.5 9 4.5 9-4.5M12 12v9M7.5 5.25l9 4.5"/></symbol>
+  </svg>
+    <header class="site-header" id="top">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="Credent Technologies home">
+          <img src="assets/voice-logo.svg" alt="" width="36" height="26">
+          <span>Credent <span class="brand-name-detail">Technologies</span></span>
         </a>
-        <a href="flash.html" style="font-size:14px;color:#8fb6ff;text-decoration:none;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:13px 20px;">Flash a device</a>
-        <a href="esp-pair.html" style="font-size:14px;color:#8fb6ff;text-decoration:none;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:13px 20px;">Pair a device</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+          Menu
+          <svg class="icon menu-icon" aria-hidden="true" focusable="false"><use href="#icon-menu"/></svg>
+          <svg class="icon close-icon" aria-hidden="true" focusable="false"><use href="#icon-close"/></svg>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="#platform">Platform</a>
+          <a href="#gateway">Gateway</a>
+          <a href="#example">Sample call</a>
+          <a class="button button-outline nav-contact" href="#contact">Talk to us <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"/></svg></a>
+        </nav>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;">
-        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;color:#9af7c9;border:1px solid rgba(40,224,138,.35);background:rgba(40,224,138,.07);border-radius:999px;padding:6px 12px;">Credent-owned VAD · ASR · TTS</span>
-        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;color:#ffd9a0;border:1px solid rgba(255,180,80,.35);background:rgba(255,180,80,.07);border-radius:999px;padding:6px 12px;">Emrys AI brain</span>
-      </div>
-    </div>
-    <a href="voice-demo.html" aria-label="Open the 3D voice engine demo" style="display:block;position:relative;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:
-        radial-gradient(60% 60% at 60% 0%,rgba(108,92,231,.28),transparent 70%),
-        radial-gradient(50% 50% at 10% 90%,rgba(51,235,255,.18),transparent 70%),
-        linear-gradient(165deg,#0b1022,#06070f);min-height:300px;text-decoration:none;box-shadow:0 30px 80px rgba(0,0,0,.5);">
-      <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(120,160,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(120,160,255,.06) 1px,transparent 1px);background-size:34px 34px;mask:radial-gradient(70% 70% at 60% 50%,#000 40%,transparent 100%);"></div>
-      <div style="position:relative;padding:30px;display:flex;flex-direction:column;height:100%;justify-content:space-between;min-height:300px;">
-        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#33EBFF;">Interactive 3D · live walkthrough</div>
-        <div style="display:flex;flex-direction:column;gap:9px;">
-          <div style="color:#eef1fb;font-weight:600;font-size:15px;">🎙️ → 🧠 Emrys → 🔊</div>
-          <div style="color:#9aa3c0;font-size:13px;line-height:1.5;">Spin the real Mino model and watch each stage of the voice pipeline light up — mic, detection, speech‑to‑text, Emrys, and speech back.</div>
-          <div style="margin-top:6px;display:inline-flex;align-items:center;gap:8px;color:#33EBFF;font-weight:600;font-size:14px;">Open the demo
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </header>
+
+    <main id="main" tabindex="-1">
+    <div class="masthead">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span class="indicator" aria-hidden="true"></span>Credent Voice</p>
+          <h1 id="hero-title">Voice AI that speaks your <em>language.</em></h1>
+          <p class="hero-description">Credent Voice is an AI phone agent that answers calls, speaks with customers in different languages, and helps with everyday questions and requests.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#contact">Discuss a pilot <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"/></svg></a>
+            <a class="button button-outline" href="#example">See a sample call <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-down"/></svg></a>
           </div>
         </div>
+        <figure class="signal-card" aria-labelledby="signal-title">
+          <div class="signal-header">
+            <div class="signal-identity">
+              <span class="signal-mark"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-wave"/></svg></span>
+              <div><p id="signal-title">Credent Voice</p><span>Phone conversation</span></div>
+            </div>
+            <span class="signal-label">Illustration</span>
+          </div>
+          <div class="signal-visual" aria-hidden="true">
+            <canvas class="signal-canvas" width="530" height="208"></canvas>
+          </div>
+          <figcaption class="signal-flow">
+            <span>Listen</span>
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"/></svg>
+            <span>Understand</span>
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"/></svg>
+            <span>Respond</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <div class="hero-strip">
+        <ul class="wrap strip-list" aria-label="Credent Voice focus">
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-language"/></svg> Multilingual conversations</li>
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-phone"/></svg> Ordinary phone calls</li>
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-callers"/></svg> Up to 5 customer calls at once</li>
+        </ul>
       </div>
-    </a>
-  </div>
-</section>
-
-<!-- ============== DOWNLOAD THE APP ============== -->
-<section class="download" id="download">
-  <canvas class="download-bg" id="downloadCanvas"></canvas>
-  <div class="download-inner">
-    <div class="section-tag"><span>09</span><span>THE CREDENT APP · EMRYS AI</span></div>
-    <h2 class="download-title">
-      <span class="reveal-text">Meet <em>Emrys</em> — the agent</span>
-      <span class="reveal-text">that <span class="grad-text">teaches</span>.</span>
-    </h2>
-    <p class="download-lead reveal-text">
-      The Credent desktop app puts an agentic AI tutor on every machine — it teaches one
-      step at a time, reads files, images and voice, runs live calls, and guides a student's
-      screen with permission. Built for the classroom and the training floor.
-    </p>
-
-    <div class="download-cards">
-      <!-- Windows -->
-      <article class="dl-card" data-tilt data-cursor="hover">
-        <div class="dl-card-glow"></div>
-        <div class="dl-os">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zM10.5 12.5v7.1L3 18.5v-6zM11.5 4.25 21 3v8.5h-9.5zM21 12.5V21l-9.5-1.25V12.5z"/></svg>
-        </div>
-        <h3>Windows</h3>
-        <p class="dl-meta">Windows 10 / 11 · 64-bit · ~83 MB</p>
-        <a class="btn btn-primary btn-full" href="https://github.com/CredentAppDev/credent-website/releases/download/v1.6.32/Credent-Setup-1.6.32.exe" data-cursor="hover">
-          <span>Download for Windows</span>
-          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
-        <span class="dl-note">.exe · installer · auto-updates · v1.6.32 beta</span>
-      </article>
-
-      <!-- macOS -->
-      <article class="dl-card" data-tilt data-cursor="hover">
-        <div class="dl-card-glow"></div>
-        <div class="dl-os">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 3c.1 1.2-.4 2.3-1.1 3.1-.8.9-2 1.5-3.1 1.4-.1-1.2.4-2.4 1.1-3.1.8-.9 2.1-1.4 3.1-1.4zM19.8 17c-.5 1.2-1.1 2.3-1.9 3.3-.7.9-1.5 1.9-2.6 1.9-1 0-1.4-.6-2.6-.6-1.2 0-1.6.6-2.6.6-1.1 0-1.9-1-2.6-2-1.6-2.1-2.8-6-1.2-8.6.8-1.3 2.1-2.1 3.6-2.1 1 0 2 .7 2.6.7.6 0 1.8-.8 3.1-.7.5 0 2.1.2 3.1 1.6-2.8 1.6-2.4 5.5.7 6.9z"/></svg>
-        </div>
-        <h3>macOS</h3>
-        <p class="dl-meta">macOS 10.15+ · Intel &amp; Apple Silicon (Rosetta) · .dmg</p>
-        <a class="btn btn-primary btn-full" href="https://github.com/CredentAppDev/credent-website/releases/download/v1.6.32/Credent-1.6.32-arm64.dmg" data-cursor="hover">
-          <span>Download for macOS</span>
-          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
-        <span class="dl-note">.dmg · v1.6.32 beta · first launch: right-click → Open</span>
-      </article>
     </div>
 
-    <!-- ACCESS / PASSKEY REQUEST -->
-    <div class="access-wrap" id="get-access">
-      <form class="access-card" data-cursor="hover" onsubmit="handleSubmit(event,'passkey')" novalidate>
-        <div class="access-head">
-          <span class="access-key" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none"><path d="M15 7a4 4 0 1 1-3.9 5H7v3H4v-3H2.5l1.2-1.2A4 4 0 0 1 9 7m6 1.5h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-          <h3>Get your access passkey</h3>
-          <p>Installed the app? Request your one-time login passkey. Enter your details and our team will send it to you — on WhatsApp or by email, your choice.</p>
-        </div>
-
-        <div class="field"><input type="text" id="pk-name" required autocomplete="name" /><label>Full Name</label><span class="field-line"></span></div>
-        <div class="field-row">
-          <div class="field"><input type="tel" id="pk-whatsapp" required autocomplete="tel" inputmode="tel" placeholder=" " /><label>WhatsApp Number (with country code)</label><span class="field-line"></span></div>
-          <div class="field"><input type="email" id="pk-email" required autocomplete="email" /><label>Email</label><span class="field-line"></span></div>
-        </div>
-
-        <div class="access-channel">
-          <span class="access-channel-label">Send my passkey to my</span>
-          <div class="channel-options">
-            <label class="channel-opt" data-cursor="hover">
-              <input type="radio" name="pk-channel" value="whatsapp" checked />
-              <span class="channel-chip">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2m5.8 14.13c-.24.68-1.4 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.27-.29.58-.36.78-.36l.56.01c.18.01.42-.07.66.5.24.59.83 2.03.9 2.18.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.16-.29.37-.42.49-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.19.68-.79.86-1.07.18-.27.36-.22.61-.13.25.09 1.6.75 1.87.89.27.14.46.21.53.32.07.12.07.66-.17 1.34"/></svg>
-                WhatsApp
-              </span>
-            </label>
-            <label class="channel-opt" data-cursor="hover">
-              <input type="radio" name="pk-channel" value="email" />
-              <span class="channel-chip">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="m3 7 9 6 9-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                Email
-              </span>
-            </label>
+      <section class="section gateway-section" id="gateway" aria-labelledby="gateway-title">
+        <div class="wrap gateway-grid">
+          <figure class="gateway-figure">
+            <div class="gateway-image">
+              <img src="assets/gateway-concept.webp" alt="Concept rendering of a black Credent Voice Gateway enclosure with two antennas" width="1440" height="767" loading="lazy">
+            </div>
+            <figcaption>Credent Voice Gateway <span>Concept rendering</span></figcaption>
+          </figure>
+          <div class="gateway-copy">
+            <p class="eyebrow">The Credent Voice Gateway</p>
+            <h2 id="gateway-title">Connect your phone line to conversational AI.</h2>
+            <p class="section-copy">The Gateway connects Credent Voice to your existing phone setup. Each caller gets a separate conversation, so customers can get help while other calls are in progress.</p>
+            <ul class="gateway-features">
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-link"/></svg> Connect through your existing phone setup, subject to carrier integration.</li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-shield"/></svg> Require caller verification before account-specific actions.</li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-server"/></svg> Evaluate cloud or on-site processing during the pilot.</li>
+            </ul>
+            <a class="text-link" href="#contact">Talk to us about the Gateway <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"/></svg></a>
           </div>
         </div>
+      </section>
 
-        <button type="submit" class="btn btn-primary btn-full" data-cursor="hover">
-          <span>Request my passkey</span>
-          <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
+      <section class="section platform-section" id="platform" aria-labelledby="platform-title">
+        <div class="wrap">
+          <div class="section-intro">
+            <p class="eyebrow">The voice platform</p>
+            <h2 id="platform-title">From the caller’s words to a spoken answer.</h2>
+          </div>
+          <div class="platform-grid">
+            <article class="platform-card">
+              <span class="platform-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-microphone"/></svg></span>
+              <p class="eyebrow">Speech recognition</p>
+              <h3>Credent Listen</h3>
+              <p>Turns the caller’s speech into text for the voice agent to process.</p>
+            </article>
+            <article class="platform-card">
+              <span class="platform-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-conversation"/></svg></span>
+              <p class="eyebrow">Conversation and workflows</p>
+              <h3>Emrys</h3>
+              <p>Interprets the request. In a Gateway integration, the organization determines which actions are allowed and when to require verification.</p>
+            </article>
+            <article class="platform-card">
+              <span class="platform-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-speaker"/></svg></span>
+              <p class="eyebrow">Speech synthesis</p>
+              <h3>Spoken responses</h3>
+              <p>Turns the platform’s replies into audio so callers can hear the answer in the language selected for their call.</p>
+            </article>
+          </div>
+        </div>
+      </section>
 
-        <div class="access-or"><span>or message us directly</span></div>
-        <!-- FREE click-to-chat → Credent WhatsApp (+233 25 763 3623). -->
-        <a class="access-wa" href="https://wa.me/233257633623?text=Hi%20Credent%2C%20I%27ve%20installed%20the%20app%20and%20would%20like%20my%20login%20passkey." target="_blank" rel="noopener" data-cursor="hover">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2m5.8 14.13c-.24.68-1.4 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.27-.29.58-.36.78-.36l.56.01c.18.01.42-.07.66.5.24.59.83 2.03.9 2.18.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.16-.29.37-.42.49-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.19.68-.79.86-1.07.18-.27.36-.22.61-.13.25.09 1.6.75 1.87.89.27.14.46.21.53.32.07.12.07.66-.17 1.34"/></svg>
-          <span>Chat with us on WhatsApp</span>
-        </a>
+      <section class="section example-section" id="example" aria-labelledby="example-title">
+        <div class="wrap example-grid">
+          <div>
+            <p class="eyebrow">Sample calls</p>
+            <h2 id="example-title">What happens when a caller needs help?</h2>
+            <p class="section-copy">See how Credent Voice could answer a question about opening hours or help someone check on an order.</p>
+            <p class="example-note">Illustrative scripts. Each organization sets what the agent can answer and when it should hand off to a person.</p>
+          </div>
+          <div class="example-card">
+            <div class="example-controls" role="group" aria-label="Sample call scenarios" hidden>
+              <button class="scenario" type="button" aria-controls="opening-hours"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-clock"/></svg> Opening hours</button>
+              <button class="scenario" type="button" aria-controls="order-status"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-package"/></svg> Order status</button>
+            </div>
+            <div class="transcript" id="opening-hours">
+              <h3 class="transcript-heading">Opening hours</h3>
+              <p><span>Caller</span>“What time do you close today?”</p>
+              <p><span>Credent Voice</span>“We’re open until 6 p.m. today. Would you like directions?”</p>
+            </div>
+            <div class="transcript" id="order-status">
+              <h3 class="transcript-heading">Order status</h3>
+              <p><span>Caller</span>“Can you tell me if my order is ready?”</p>
+              <p><span>Credent Voice</span>“I can help you check. What’s your order reference?”</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <p class="access-fine">One-time use · we never share your details. By requesting access you agree to be contacted about your Credent account.</p>
-      </form>
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="wrap contact-panel">
+          <div>
+            <p class="eyebrow">Credent Voice pilots</p>
+            <h2 id="contact-title">Let’s talk about your first pilot.</h2>
+            <p class="section-copy">Tell us which calls your team handles today and where voice AI could help.</p>
+          </div>
+          <div class="actions contact-actions">
+            <a class="button button-dark" href="https://wa.me/233257633623?text=Hello%20Credent%2C%20I%27d%20like%20to%20discuss%20a%20Credent%20Voice%20pilot.">Message on WhatsApp <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"/></svg></a>
+            <a class="button button-light" href="tel:+233240870067"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-phone"/></svg> Call +233 240 870 067</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top" aria-label="Credent Technologies home">
+        <img src="assets/voice-logo.svg" alt="" width="33" height="24">
+        <span>Credent <span class="brand-name-detail">Technologies</span></span>
+      </a>
+      <span>© Credent Technologies</span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="about.html">About us</a>
+        <a href="#top">Back to top <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up"/></svg></a>
+      </nav>
     </div>
-
-    <p class="download-more reveal-text">
-      Want the full feature tour and install guide?
-      <a href="app/index.html" data-cursor="hover">Open the app site →</a>
-    </p>
-  </div>
-</section>
-
-<!-- ============== CONTACT / FORMS ============== -->
-<section class="contact" id="contact">
-  <div class="section-tag"><span>10</span><span>JOIN THE FUTURE</span></div>
-
-  <div class="contact-grid">
-    <!-- School Demo -->
-    <form class="contact-card" id="demo" data-cursor="hover" onsubmit="handleSubmit(event,'demo')">
-      <h3>Request a school demo</h3>
-      <p>Bring Credent to your school. Tell us about you — we'll come build the future with your students.</p>
-
-      <div class="field">
-        <input type="text" id="demo-school" required />
-        <label>School Name</label>
-        <span class="field-line"></span>
-      </div>
-      <div class="field-row">
-        <div class="field"><input type="text" id="demo-name" required /><label>Your Name</label><span class="field-line"></span></div>
-        <div class="field"><input type="text" id="demo-role" required /><label>Your Role</label><span class="field-line"></span></div>
-      </div>
-      <div class="field-row">
-        <div class="field"><input type="email" id="demo-email" required /><label>Email</label><span class="field-line"></span></div>
-        <div class="field"><input type="tel" id="demo-phone" required /><label>Phone</label><span class="field-line"></span></div>
-      </div>
-      <div class="field"><input type="text" id="demo-location" required /><label>School Location</label><span class="field-line"></span></div>
-      <div class="field"><textarea id="demo-message" rows="3"></textarea><label>Tell us about your school</label><span class="field-line"></span></div>
-
-      <button type="submit" class="btn btn-primary btn-full">
-        <span>Submit Request</span>
-        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-    </form>
-
-    <!-- Teacher Employment -->
-    <form class="contact-card" id="instructor" data-cursor="hover" onsubmit="handleSubmit(event,'instructor')">
-      <h3>Become an instructor</h3>
-      <p>Join our certified faculty. Submit your CV, application letter, and degree to be considered.</p>
-
-      <div class="field-row">
-        <div class="field"><input type="text" id="ins-name" required /><label>Full Name</label><span class="field-line"></span></div>
-        <div class="field"><input type="email" id="ins-email" required /><label>Email</label><span class="field-line"></span></div>
-      </div>
-      <div class="field-row">
-        <div class="field"><input type="tel" id="ins-phone" required /><label>Phone</label><span class="field-line"></span></div>
-        <div class="field"><input type="text" id="ins-subject" required /><label>Specialty (e.g. Robotics, AI, Coding)</label><span class="field-line"></span></div>
-      </div>
-
-      <div class="upload"><label class="upload-box" for="ins-cv">
-        <span class="upload-icon">↑</span><span class="upload-text"><strong>Upload CV</strong><em>PDF / DOCX</em></span>
-        <input type="file" id="ins-cv" accept=".pdf,.doc,.docx" hidden /></label></div>
-      <div class="upload"><label class="upload-box" for="ins-letter">
-        <span class="upload-icon">↑</span><span class="upload-text"><strong>Application Letter</strong><em>PDF / DOCX</em></span>
-        <input type="file" id="ins-letter" accept=".pdf,.doc,.docx" hidden /></label></div>
-      <div class="upload"><label class="upload-box" for="ins-degree">
-        <span class="upload-icon">↑</span><span class="upload-text"><strong>Degree Certificate</strong><em>PDF / Image</em></span>
-        <input type="file" id="ins-degree" accept=".pdf,image/*" hidden /></label></div>
-
-      <button type="submit" class="btn btn-primary btn-full">
-        <span>Apply Now</span>
-        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-    </form>
-  </div>
-</section>
-
-<!-- ============== FOOTER ============== -->
-<footer class="footer">
-  <div class="footer-top">
-    <div class="footer-brand">
-      <img src="assets/logo.svg" alt="Credent" />
-      <h2 class="footer-mark"><span>CREDENT</span></h2>
-      <p>Africa's number one hub for Artificial Intelligence and Robotics. Built in Ghana, designed for the world.</p>
-    </div>
-    <div class="footer-cols">
-      <div class="footer-col">
-        <h5>Divisions</h5>
-        <a href="education.html" data-cursor="hover">Robotics Education</a>
-        <a href="industrial.html" data-cursor="hover">Industrial</a>
-        <a href="#about" data-cursor="hover">About</a>
-        <a href="#vision" data-cursor="hover">Vision &amp; Mission</a>
-        <a href="#founders" data-cursor="hover">Leadership</a>
-      </div>
-      <div class="footer-col">
-        <h5>Engage</h5>
-        <a href="#demo" data-cursor="hover">School Demo</a>
-        <a href="#instructor" data-cursor="hover">Become Instructor</a>
-        <a href="#download" data-cursor="hover">Download the App</a>
-        <a href="#testimonials" data-cursor="hover">Voices</a>
-        <a href="#gallery" data-cursor="hover">Gallery</a>
-        <a href="/twi-review/" data-cursor="hover">Twi Review Pilot</a>
-      </div>
-      <div class="footer-col">
-        <h5>Contact</h5>
-        <a href="mailto:credent.gh.com" data-cursor="hover">credent.gh.com</a>
-        <a href="tel:+233240870067" data-cursor="hover">+233 240 870 067</a>
-        <a href="tel:+233257633623" data-cursor="hover">+233 257 633 623</a>
-        <a href="https://credent.gh.com" data-cursor="hover">credent.gh.com</a>
-      </div>
-    </div>
-  </div>
-  <div class="footer-mega">
-    <span>CREDENT</span>
-  </div>
-  <div class="footer-bottom">
-    <span>© <span id="year"></span> Credent Company Limited. All rights reserved. Developed by Ernest Owoahene Acheampong.</span>
-    <span>Made in Ghana 🇬🇭 · Built for Africa</span>
-  </div>
-</footer>
-
-<!-- ============== TOAST ============== -->
-<div class="toast" id="toast"><span></span></div>
-
-<!-- ============== LIBS ============== -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="app.js?v=10"></script>
+  </footer>
 </body>
 </html>
