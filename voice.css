@@ -54,7 +54,38 @@ h3 { font-size: clamp(1.28rem, 1.9vw, 1.75rem); font-weight: 620; letter-spacing
 .hero h1 em { display: block; color: #585858; font-style: normal; }
 .hero-description { max-width: 43ch; margin-top: 24px; font-size: clamp(1.06rem, 1.45vw, 1.25rem); line-height: 1.56; color: var(--muted); }
 .hero .actions { margin-top: 27px; }
-.hero-art { width: 100%; height: auto; }
+.hero-art { position: relative; width: 100%; --sculpture-cycle: 7.6s; }
+.sculpture { display: block; width: 100%; height: auto; overflow: visible; }
+.sculpture-layers, .sculpture-control, .play-glyph { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-art[data-motion] .sculpture-still { animation: sculpture-at-rest var(--sculpture-cycle) steps(1, end) infinite; }
+  @keyframes sculpture-at-rest {
+    0%, 92%, 100% { visibility: visible; }
+    8% { visibility: hidden; }
+  }
+  .hero-art[data-motion] .sculpture-layers { display: inline; }
+  .hero-art[data-motion] .sculpture-middle, .hero-art[data-motion] .sculpture-top {
+    transform-origin: 245px 195px;
+    animation: sculpture-unfold var(--sculpture-cycle) cubic-bezier(.45,0,.38,1) infinite;
+  }
+  .sculpture-top { --split-x: -16px; --split-y: -34px; --split-angle: -3deg; }
+  .sculpture-middle { --split-x: 8px; --split-y: -14px; --split-angle: 1.5deg; }
+  @keyframes sculpture-unfold {
+    0%, 8%, 92%, 100% { transform: none; }
+    46%, 54% { transform: translate(var(--split-x), var(--split-y)) rotate(var(--split-angle)); }
+  }
+  .hero-art:is([data-motion="paused"], [data-offscreen]) :is(.sculpture-still, .sculpture-middle, .sculpture-top) {
+    animation-play-state: paused;
+  }
+  .sculpture-control {
+    position: absolute; right: 1%; bottom: 1%; display: grid; place-items: center; padding: 0;
+    width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: white;
+  }
+  .sculpture-control:hover { background: var(--paper); border-color: #aaa; }
+  .sculpture-control svg { width: 18px; height: 18px; }
+  .hero-art[data-motion="paused"] .pause-glyph { display: none; }
+  .hero-art[data-motion="paused"] .play-glyph { display: inline; }
+}
 .hero-strip { border-block: 1px solid var(--line); }
 .strip-list { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); margin-block: 0; padding: 21px 0; list-style: none; }
 .strip-list li { display: flex; gap: 10px; align-items: center; justify-content: center; text-align: center; font-size: .94rem; font-weight: 540; }

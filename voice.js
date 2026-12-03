@@ -56,6 +56,28 @@ document.querySelector(".site-header").addEventListener("keydown", (event) => {
 mobileLayout.addEventListener("change", updateMenuLayout);
 updateMenuLayout();
 
+const sculpture = document.querySelector(".hero-art");
+if (sculpture) {
+  const control = sculpture.querySelector(".sculpture-control");
+  sculpture.dataset.motion = "playing";
+  control.hidden = false;
+
+  control.addEventListener("click", () => {
+    const paused = sculpture.dataset.motion === "playing";
+    sculpture.dataset.motion = paused ? "paused" : "playing";
+    const label = paused ? "Play sculpture animation" : "Pause sculpture animation";
+    control.setAttribute("aria-label", label);
+    control.title = label;
+  });
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      sculpture.toggleAttribute("data-offscreen", !entry.isIntersecting);
+    });
+    observer.observe(sculpture);
+  }
+}
+
 const exampleCard = document.querySelector(".example-card");
 
 if (exampleCard) {
