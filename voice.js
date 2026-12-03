@@ -3,6 +3,7 @@ const legacySections = new Map([
   ["#hero", "#top"],
   ["#voice-engine", "#platform"],
   ["#about", "about.html"],
+  ["#faqs", "faqs.html"],
   ["#vision", "about.html#vision"],
   ["#founders", "about.html#leadership"],
   ["#leadership", "about.html#leadership"],
