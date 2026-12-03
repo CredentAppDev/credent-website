@@ -3,23 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0c1020">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Credent Voice is an AI phone agent that answers calls and helps customers in multiple languages, with up to five calls at once.">
   <title>Credent Technologies | Credent Voice</title>
   <link rel="canonical" href="https://credentgh.com/">
   <link rel="icon" href="assets/voice-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="voice.css">
-  <script src="voice.js" defer></script>
+  <link rel="stylesheet" href="voice.css?v=20261203">
+  <script src="voice.js?v=20261203" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
     <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
-    <symbol id="icon-arrow-down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol>
-    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
-    <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
     <symbol id="icon-wave" viewBox="0 0 24 24"><path d="M4 10v4m4-7v10m4-13v16m4-13v10m4-7v4"/></symbol>
     <symbol id="icon-language" viewBox="0 0 24 24"><path d="M12 16H8l-4 4v-4H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v4M6 8h8m-8 4h4m3 8 4-9 4 9m-7-3h6"/></symbol>
     <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M21 17.5v2a1.5 1.5 0 0 1-1.6 1.5A18 18 0 0 1 3 4.6 1.5 1.5 0 0 1 4.5 3h2A1.5 1.5 0 0 1 8 4.2l.7 3a1.5 1.5 0 0 1-.4 1.4L7 10a14 14 0 0 0 7 7l1.4-1.3a1.5 1.5 0 0 1 1.4-.4l3 .7a1.5 1.5 0 0 1 1.2 1.5Z"/></symbol>
@@ -45,55 +41,64 @@
           <svg class="icon close-icon" aria-hidden="true" focusable="false"><use href="#icon-close"/></svg>
         </button>
         <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-          <a href="#platform">Platform</a>
+          <a href="#services">Services</a>
           <a href="#gateway">Gateway</a>
-          <a href="#example">Sample call</a>
-          <a class="button button-outline nav-contact" href="#contact">Talk to us <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"/></svg></a>
+          <a href="#example">Sample calls</a>
+          <a href="#faqs">FAQs</a>
+          <a class="button button-outline nav-contact" href="#contact">Talk to us</a>
         </nav>
       </div>
     </header>
 
     <main id="main" tabindex="-1">
-    <div class="masthead">
-      <section class="hero wrap" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow hero-eyebrow"><span class="indicator" aria-hidden="true"></span>Credent Voice</p>
-          <h1 id="hero-title">Voice AI that speaks your <em>language.</em></h1>
-          <p class="hero-description">Credent Voice is an AI phone agent that answers calls, speaks with customers in different languages, and helps with everyday questions and requests.</p>
-          <div class="actions">
-            <a class="button button-primary" href="#contact">Discuss a pilot <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"/></svg></a>
-            <a class="button button-outline" href="#example">See a sample call <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-down"/></svg></a>
-          </div>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="product-label"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-wave"/></svg> Credent Voice</p>
+        <h1 id="hero-title">AI that speaks <em>your language.</em></h1>
+        <p class="hero-description">An AI phone agent that answers calls, helps customers with everyday requests, and speaks with them in different languages.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#contact">Discuss a pilot</a>
+          <a class="button button-outline" href="#example">Explore sample calls</a>
         </div>
-        <figure class="signal-card" aria-labelledby="signal-title">
-          <div class="signal-header">
-            <div class="signal-identity">
-              <span class="signal-mark"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-wave"/></svg></span>
-              <div><p id="signal-title">Credent Voice</p><span>Phone conversation</span></div>
-            </div>
-            <span class="signal-label">Illustration</span>
-          </div>
-          <div class="signal-visual" aria-hidden="true">
-            <canvas class="signal-canvas" width="530" height="208"></canvas>
-          </div>
-          <figcaption class="signal-flow">
-            <span>Listen</span>
-            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"/></svg>
-            <span>Understand</span>
-            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"/></svg>
-            <span>Respond</span>
-          </figcaption>
-        </figure>
-      </section>
-
-      <div class="hero-strip">
-        <ul class="wrap strip-list" aria-label="Credent Voice focus">
-          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-language"/></svg> Multilingual conversations</li>
-          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-phone"/></svg> Ordinary phone calls</li>
-          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-callers"/></svg> Up to 5 customer calls at once</li>
-        </ul>
       </div>
+      <img class="hero-art" src="assets/voice-sculpture.webp" alt="" width="1200" height="988" fetchpriority="high">
+    </section>
+    <div class="hero-strip">
+      <ul class="wrap strip-list" aria-label="Credent Voice capabilities">
+        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-language"/></svg> Multilingual conversations</li>
+        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-phone"/></svg> Ordinary phone calls</li>
+        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-callers"/></svg> Up to 5 customer calls at once</li>
+      </ul>
     </div>
+
+    <section class="section services-section" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <p class="eyebrow">Services</p>
+          <h2 id="services-title">Bring voice support to your organization.</h2>
+        </div>
+        <div class="service-grid">
+          <article>
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-conversation"/></svg>
+            <h3>Customer call handling</h3>
+            <p>Give callers spoken answers to routine questions using the information your team approves.</p>
+            <a class="text-link" href="#example">Explore the conversations</a>
+          </article>
+          <article>
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-link"/></svg>
+            <h3>Phone integration</h3>
+            <p>Work with us to connect the Gateway to your phone setup and define when a call should reach your team.</p>
+            <a class="text-link" href="#gateway">Meet the Gateway</a>
+          </article>
+          <article>
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-microphone"/></svg>
+            <h3>Voice pilot design</h3>
+            <p>Choose a call type, the languages your customers use, and the outcomes you want to measure.</p>
+            <a class="text-link" href="#pilot">Plan your pilot</a>
+          </article>
+        </div>
+      </div>
+    </section>
 
       <section class="section gateway-section" id="gateway" aria-labelledby="gateway-title">
         <div class="wrap gateway-grid">
@@ -105,14 +110,14 @@
           </figure>
           <div class="gateway-copy">
             <p class="eyebrow">The Credent Voice Gateway</p>
-            <h2 id="gateway-title">Connect your phone line to conversational AI.</h2>
+            <h2 id="gateway-title">Your phone line, connected.</h2>
             <p class="section-copy">The Gateway connects Credent Voice to your existing phone setup. Each caller gets a separate conversation, so customers can get help while other calls are in progress.</p>
             <ul class="gateway-features">
               <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-link"/></svg> Connect through your existing phone setup, subject to carrier integration.</li>
               <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-shield"/></svg> Require caller verification before account-specific actions.</li>
               <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-server"/></svg> Evaluate cloud or on-site processing during the pilot.</li>
             </ul>
-            <a class="text-link" href="#contact">Talk to us about the Gateway <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"/></svg></a>
+            <a class="text-link" href="#contact">Talk to us about the Gateway</a>
           </div>
         </div>
       </section>
@@ -121,7 +126,7 @@
         <div class="wrap">
           <div class="section-intro">
             <p class="eyebrow">The voice platform</p>
-            <h2 id="platform-title">From the caller’s words to a spoken answer.</h2>
+            <h2 id="platform-title">Inside a voice conversation.</h2>
           </div>
           <div class="platform-grid">
             <article class="platform-card">
@@ -150,14 +155,15 @@
         <div class="wrap example-grid">
           <div>
             <p class="eyebrow">Sample calls</p>
-            <h2 id="example-title">What happens when a caller needs help?</h2>
-            <p class="section-copy">See how Credent Voice could answer a question about opening hours or help someone check on an order.</p>
-            <p class="example-note">Illustrative scripts. Each organization sets what the agent can answer and when it should hand off to a person.</p>
+            <h2 id="example-title">Explore a sample call.</h2>
+            <p class="section-copy">Choose a scenario to see how Credent Voice could answer a caller or bring a team member into the conversation.</p>
+            <p class="example-note">Illustrative transcripts. Your team defines the answers and handoff rules.</p>
           </div>
           <div class="example-card">
             <div class="example-controls" role="group" aria-label="Sample call scenarios" hidden>
               <button class="scenario" type="button" aria-controls="opening-hours"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-clock"/></svg> Opening hours</button>
               <button class="scenario" type="button" aria-controls="order-status"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-package"/></svg> Order status</button>
+              <button class="scenario" type="button" aria-controls="team-handoff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-callers"/></svg> Team handoff</button>
             </div>
             <div class="transcript" id="opening-hours">
               <h3 class="transcript-heading">Opening hours</h3>
@@ -169,6 +175,36 @@
               <p><span>Caller</span>“Can you tell me if my order is ready?”</p>
               <p><span>Credent Voice</span>“I can help you check. What’s your order reference?”</p>
             </div>
+            <div class="transcript" id="team-handoff">
+              <h3 class="transcript-heading">Team handoff</h3>
+              <p><span>Caller</span>“Can I speak to someone about my request?”</p>
+              <p><span>Credent Voice</span>“Of course. What’s your request about so I can direct you to the right team?”</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pilot-section" id="pilot" aria-labelledby="pilot-title">
+        <div class="wrap split">
+          <div><p class="eyebrow">Pilot planning</p><h2 id="pilot-title">Start with one kind of call.</h2></div>
+          <ol class="pilot-steps">
+            <li><h3>Define the request</h3><p>Pick a recurring question and agree on what a helpful answer sounds like.</p></li>
+            <li><h3>Prepare the conversation</h3><p>Provide approved responses, language preferences, and the point at which a person should step in.</p></li>
+            <li><h3>Review the calls</h3><p>Try representative calls with your team. Check answer quality, clarity, and handoffs before expanding the scope.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faqs" aria-labelledby="faq-title">
+        <div class="wrap split">
+          <div><p class="eyebrow">FAQs</p><h2 id="faq-title">Frequently asked questions.</h2></div>
+          <div class="faq-list">
+            <details><summary>Do customers need an app?</summary><p>Customers use an ordinary phone to dial the number connected to your voice service.</p></details>
+            <details><summary>How many customers can call at once?</summary><p>The Credent Voice Gateway handles up to five simultaneous customer calls. Each caller has a separate conversation.</p></details>
+            <details><summary>Which languages can we use?</summary><p>Credent Voice is designed for multilingual conversations. During pilot planning, we confirm the languages you need and test examples with your team.</p></details>
+            <details><summary>Can we keep our existing phone number?</summary><p>That depends on your carrier and how calls reach your team today. We review call routing and number requirements with you before connecting the Gateway.</p></details>
+            <details><summary>When does a person take over?</summary><p>Your team decides which requests the agent can handle, which require verification, and where callers should go for further help. We test those rules during the pilot.</p></details>
+            <details><summary>How do we get started?</summary><p>Tell us about one recurring customer call, the languages involved, and your current phone setup. We’ll use that information to discuss the scope of a pilot.</p></details>
           </div>
         </div>
       </section>
@@ -181,7 +217,7 @@
             <p class="section-copy">Tell us which calls your team handles today and where voice AI could help.</p>
           </div>
           <div class="actions contact-actions">
-            <a class="button button-dark" href="https://wa.me/233257633623?text=Hello%20Credent%2C%20I%27d%20like%20to%20discuss%20a%20Credent%20Voice%20pilot.">Message on WhatsApp <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"/></svg></a>
+            <a class="button button-dark" href="https://wa.me/233257633623?text=Hello%20Credent%2C%20I%27d%20like%20to%20discuss%20a%20Credent%20Voice%20pilot.">Message on WhatsApp</a>
             <a class="button button-light" href="tel:+233240870067"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-phone"/></svg> Call +233 240 870 067</a>
           </div>
         </div>
@@ -197,7 +233,9 @@
       <span>© Credent Technologies</span>
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="about.html">About us</a>
-        <a href="#top">Back to top <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up"/></svg></a>
+        <a href="#services">Services</a>
+        <a href="#faqs">FAQs</a>
+        <a href="#top">Back to top</a>
       </nav>
     </div>
   </footer>

@@ -6,7 +6,7 @@ const legacySections = new Map([
   ["#vision", "about.html#vision"],
   ["#founders", "about.html#leadership"],
   ["#leadership", "about.html#leadership"],
-  ...["divisions", "services", "testimonials", "gallery", "download", "get-access", "demo", "instructor"]
+  ...["divisions", "testimonials", "gallery", "download", "get-access", "demo", "instructor"]
     .map((section) => ["#" + section, "legacy.html#" + section]),
 ]);
 
@@ -76,41 +76,4 @@ if (exampleCard) {
   showScenario(scenarioButtons[0]);
   exampleCard.classList.add("example-interactive");
   scenarioControls.hidden = false;
-}
-
-const canvas = document.querySelector(".signal-canvas");
-const context = canvas?.getContext("2d");
-
-if (context) {
-  const { width, height } = canvas;
-  const middle = height / 2;
-  canvas.width = width * 2;
-  canvas.height = height * 2;
-  context.scale(2, 2);
-
-  const colors = context.createLinearGradient(20, 0, width - 20, 0);
-  colors.addColorStop(0, "#7e81f0");
-  colors.addColorStop(.37, "#c49bff");
-  colors.addColorStop(.65, "#adaefa");
-  colors.addColorStop(1, "#8af9e7");
-  context.strokeStyle = colors;
-  context.lineWidth = 2.4;
-  context.lineCap = "round";
-  context.shadowColor = "#a5abff";
-  context.shadowBlur = 9;
-
-  const bars = 84;
-  for (let index = 0; index < bars; index += 1) {
-    const position = index / (bars - 1);
-    const x = 24 + position * (width - 48);
-    const envelope = .18 + .82 * Math.sin(Math.PI * position) ** .78;
-    const rhythm = Math.abs(Math.sin(index * .24) * Math.cos(index * .187 + 1.3));
-    const detail = .46 + .54 * Math.abs(Math.sin(index * 1.81));
-    const amplitude = 3 + 92 * envelope * (rhythm * detail + .09);
-    context.globalAlpha = .52 + .48 * envelope;
-    context.beginPath();
-    context.moveTo(x, middle - amplitude);
-    context.lineTo(x, middle + amplitude);
-    context.stroke();
-  }
 }
