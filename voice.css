@@ -110,6 +110,60 @@ h3 { font-size: clamp(1.28rem, 1.9vw, 1.75rem); font-weight: 620; letter-spacing
 .service-grid article p, .platform-card > p:last-child, .about-copy, .pilot-steps p { color: var(--muted); }
 .service-grid article p { margin: 12px 0 22px; }
 .service-grid .text-link { margin-top: auto; }
+.section-action { margin-top: 26px; }
+.text-link.section-action { display: inline-block; }
+.service-grid article:first-child { background: #171622; color: #fff; }
+.service-grid article:first-child p { color: #dad9e0; }
+.service-grid article:first-child > .icon { color: #a6ece7; }
+.service-grid article:nth-child(2) { background: #f1f0f6; }
+.service-grid article:nth-child(3) { background: #eff5f4; }
+.feature-mast { background: #f7f7f9; border-bottom: 1px solid var(--line); }
+.feature-hero, .directory-layout { display: grid; align-items: center; grid-template-columns: minmax(0,.88fr) minmax(0,1.12fr); gap: clamp(32px,6vw,96px); }
+.feature-mast .feature-hero { padding-block: clamp(52px,6.3vw,100px); }
+.feature-intro h1 { font-size: clamp(3rem,5.4vw,5.6rem); font-weight: 580; letter-spacing: -.069em; line-height: 1.02; }
+.feature-intro h1 em { display: block; font-style: normal; color: #55545e; }
+.feature-intro .actions { margin-top: 28px; gap: 16px; }
+.directory-layout { align-items: start; }
+.example-card.channel-preview { background: linear-gradient(135deg,#1e1c2b,#17171d 60%,#192c31); color: white; border: 1px solid #393842; box-shadow: 0 16px 36px #1b1e2b12; }
+.preview-caption { margin-bottom: 16px; font-weight: 650; }
+.channel-preview .example-controls { border-color: #494851; }
+.channel-preview .scenario { color: #e9e9ec; border-color: #55545e; background: transparent; }
+.channel-preview .scenario[aria-pressed="true"] { color: #172629; background: #b4f3ee; border-color: #b4f3ee; }
+.channel-preview .scenario:hover { border-color: #b4f3ee; }
+.channel-preview .transcript { align-content: start; min-height: 190px; }
+.channel-preview .transcript > p { max-width: 89%; background: #33333e; color: #f8f8fb; }
+.channel-preview .transcript > p + p { color: #151d20; background: #edf5f4; }
+.channel-preview .transcript p > span { opacity: .8; }
+.preview-note { margin-top: 16px; color: #c2c5ce; font-size: .875rem; }
+.channel-list, .gateway-path, .pilot-checks-list { border-top: 1px solid #35343c; }
+.channel-entry { display: grid; grid-template-columns: minmax(100px,.53fr) minmax(0,1.47fr); gap: 18px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+.channel-heading { display: flex; align-items: flex-start; gap: 9px; }
+.channel-heading .icon, .gateway-path .icon { color: #514575; width: 22px; height: 22px; }
+.channel-heading h3, .channel-entry h4 { margin: 0; font-size: 1.06rem; line-height: 1.35; letter-spacing: -.02em; }
+.channel-entry p, .gateway-path p { margin-top: 8px; color: var(--muted); }
+.channel-entry .pilot-status { margin-top: 12px; font-size: .93rem; border-left: 2px solid #aaa0bd; padding-left: 12px; }
+.workspace-section { background: #f3f3f6; }
+.review-example { background: #fff; border: 1px solid #dbdbe1; border-radius: 16px; padding: clamp(24px,3.2vw,48px); }
+.review-example figcaption { color: #53486d; font-size: .875rem; font-weight: 650; }
+.review-example blockquote { margin: 18px 0 24px; font-weight: 540; font-size: clamp(1.45rem,2.3vw,2.1rem); line-height: 1.2; letter-spacing: -.04em; }
+.review-example dl, .pilot-checks-list, .gateway-path { margin: 0; }
+.review-example dl > div { display: grid; grid-template-columns: minmax(100px,.7fr) 1.3fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+.review-example dt { font-weight: 620; font-size: .94rem; }
+.review-example dd, .pilot-checks-list dd { margin: 0; color: var(--muted); }
+.hardware-portrait { padding: clamp(16px,2vw,32px); background: white; border-radius: 18px; border: 1px solid #dedee3; }
+.hardware-portrait img { width: 100%; height: auto; }
+.hardware-portrait figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 14px; padding-top: 14px; border-top: 1px solid var(--line); font-size: .875rem; font-weight: 600; }
+.hardware-portrait figcaption span { font-weight: 400; color: var(--muted); }
+.gateway-specs { background: #171622; color: #fff; }
+.gateway-specs dl { margin-block: 0; padding-block: clamp(26px,3.2vw,48px); display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+.gateway-specs dl > div + div { border-left: 1px solid #51505d; padding-left: clamp(12px,2.3vw,40px); }
+.gateway-specs dt { font-size: .9rem; color: #b4e1e1; }
+.gateway-specs dd { margin: 6px 0 0; font-size: clamp(1.2rem,2.5vw,2.4rem); line-height: 1.2; letter-spacing: -.045em; }
+.gateway-path { list-style: none; padding: 0; }
+.gateway-path li { display: flex; align-items: flex-start; gap: 18px; padding-block: 24px; border-bottom: 1px solid var(--line); }
+.pilot-checks-list > div { padding-block: 20px; border-bottom: 1px solid var(--line); }
+.pilot-checks-list dt { font-weight: 650; font-size: 1.12rem; }
+.pilot-checks-list dd { margin-top: 5px; }
 .gateway-section { background: #121212; color: white; }
 .gateway-grid, .example-grid, .about-split, .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(32px, 6vw, 94px); }
 .gateway-figure { background: #f9f9f9; overflow: hidden; border-radius: 14px; color: var(--ink); }
@@ -202,6 +256,13 @@ h3 { font-size: clamp(1.28rem, 1.9vw, 1.75rem); font-weight: 620; letter-spacing
   .hero h1 { font-size: clamp(3.1rem, 7vw, 4.5rem); }
 }
 @media (max-width: 730px) {
+  .feature-hero, .directory-layout { grid-template-columns: minmax(0,1fr); }
+  .channel-preview .transcript { min-height: 0; }
+  .channel-entry { grid-template-columns: minmax(0,1fr); gap: 10px; }
+  .gateway-specs dl { grid-template-columns: minmax(0,1fr); gap: 0; }
+  .gateway-specs dl > div { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding-block: 10px; }
+  .gateway-specs dl > div + div { padding-left: 0; border-left: 0; border-top: 1px solid #51505d; }
+  .gateway-specs dd { margin: 0; text-align: right; }
   .hero, .gateway-grid, .example-grid, .about-split, .split, .faq-layout { grid-template-columns: minmax(0,1fr); }
   .hero { padding-block: 46px 24px; gap: 16px; }
   .hero h1 { font-size: clamp(3.17rem, 10.5vw, 4.9rem); margin-top: 16px; }
