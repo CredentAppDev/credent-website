@@ -2,96 +2,90 @@
 <html lang="en-GH">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#181331">
-  <meta name="description" content="Explore the Credent Voice Gateway prototype for business calls and SMS, its five-line design and what a carrier pilot must verify.">
-  <title>Five-SIM Voice Gateway | Credent Technologies</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Credent Gateway | Five-SIM voice and SMS prototype</title>
+  <meta name="description" content="Explore the five-SIM Credent Gateway, how calls and SMS reach the AI service, and the on-site checks required for a pilot.">
   <link rel="canonical" href="https://credentgh.com/gateway.html">
+  <meta property="og:site_name" content="Credent Technologies">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Credent Gateway | Five-SIM voice and SMS prototype">
+  <meta property="og:description" content="Explore the five-SIM Credent Gateway, how calls and SMS reach the AI service, and the on-site checks required for a pilot.">
+  <meta property="og:url" content="https://credentgh.com/gateway.html">
+  <meta property="og:image" content="https://credentgh.com/assets/credent-social.jpg">
+  <meta property="og:image:alt" content="Credent Voice from Credent Technologies">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/voice-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="voice.css?v=services-20261204">
-  <script src="voice.js?v=brand-nav-1" defer></script>
+  <link rel="stylesheet" href="voice.css?v=26-12">
+  <script src="voice.js?v=26-12" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-    <symbol id="icon-conversation" viewBox="0 0 24 24"><path d="M8 8h8m-8 4h5M4 5h16v11H9l-5 4Z"/></symbol>
-    <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M21 17.5v2a1.5 1.5 0 0 1-1.6 1.5A18 18 0 0 1 3 4.6 1.5 1.5 0 0 1 4.5 3h2A1.5 1.5 0 0 1 8 4.2l.7 3a1.5 1.5 0 0 1-.4 1.4L7 10a14 14 0 0 0 7 7l1.4-1.3a1.5 1.5 0 0 1 1.4-.4l3 .7a1.5 1.5 0 0 1 1.2 1.5Z"/></symbol>
-    <symbol id="icon-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M12 7.5h5m-5 9h5"/></symbol>
-  </svg>
-
-  <header class="site-header" id="top">
-    <div class="wrap header-inner">
-      <a class="brand" href="index.html" aria-label="Credent Technologies home">
-        <img src="assets/voice-logo.svg" alt="" width="36" height="26">
-        <span>Credent <span class="brand-name-detail">Technologies</span></span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
-        Menu
-        <svg class="icon menu-icon" aria-hidden="true" focusable="false"><use href="#icon-menu"/></svg>
-        <svg class="icon close-icon" aria-hidden="true" focusable="false"><use href="#icon-close"/></svg>
-      </button>
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="services.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg> Services</a>
-        <a href="gateway.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7.5h.01M7 17h.01m4.5-9.5h5m-5 9.5h5"/></svg> Gateway</a>
-        <a href="index.html#example"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10v4m4-7v10m5-14v18m5-14v10m4-7v4"/></svg> Sample calls</a>
-        <a href="faqs.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18.5 3 21v-5.5A8 8 0 0 1 2 12c0-5 4.2-9 10-9s10 4 10 9-4.2 9-10 9a11 11 0 0 1-6-2.5Z"/><path d="M9.6 9a2.5 2.5 0 0 1 4.9.5c0 1.9-2.5 2.1-2.5 3.9M12 16.4h.01"/></svg> FAQs</a>
-        <a class="button nav-contact" href="index.html#contact"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-conversation"/></svg> Talk to us</a>
+<body id="top" class="gateway">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="brand" href="index.html"><img src="assets/voice-logo.svg" alt="" width="46" height="34"><span>Credent <b>Technologies</b></span></a>
+      <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden aria-label="Menu"><svg class="ico i-menu" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="services.html">Services</a>
+        <a href="gateway.html" aria-current="page">Gateway</a>
+        <a href="banking.html">For banks</a>
+        <a href="about.html">About us</a>
+        <a href="faqs.html">FAQs</a>
+        <a class="btn dark" href="#contact">Talk to us<svg class="ico i-up" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
       </nav>
     </div>
   </header>
-
-  <main id="main" tabindex="-1">
-    <section class="feature-mast gateway-mast">
-      <div class="wrap feature-hero">
-        <div class="feature-intro"><p class="eyebrow">Credent Voice Gateway · Rev C</p>
-          <h1>Five lines for <em>customer calls.</em></h1>
-          <p class="hero-description">The Gateway is an on-site prototype that connects business SIMs to Credent Voice over Ethernet. Customers use the dialler or text app already on their phone.</p>
-          <div class="actions"><a class="button button-primary" href="#pilot-checks">Explore pilot requirements</a></div>
-        </div>
-        <figure class="hardware-portrait"><img src="assets/gateway-concept.webp" alt="Concept rendering of the black Credent Voice Gateway with two antennas" width="1440" height="767" fetchpriority="high"><figcaption>Credent Voice Gateway <span>Enclosure concept</span></figcaption></figure>
+  <main id="main">
+    <section class="wrap split page-head">
+      <div><p class="kicker">Credent Gateway · Rev C</p><h1>From any phone to your team.</h1>
+        <p class="lead">Our five-SIM Gateway connects mobile calls and SMS to Credent Voice. We’re preparing the prototype for carrier testing. Customers can use the dialler or text app they already have.</p>
+        <div class="actions"><a class="btn solid" href="#contact">Plan a pilot<svg class="ico i-up" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a class="more" href="#pilot-checks">Pilot checklist<svg class="ico i-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+      </div>
+      <figure class="device"><img width="880" height="603" src="assets/credent-gateway-revc.png" alt="Five-SIM Credent Gateway in a rounded black enclosure with two antennas, top vents and front panel controls"><figcaption>Credent Gateway <span>Rev C &nbsp; / &nbsp; Design render</span></figcaption></figure>
+    </section>
+    <div class="metrics"><dl class="wrap">
+      <div><dt>Radio design</dt><dd>5 SIM lines</dd></div>
+      <div><dt>Capacity target</dt><dd>1 call per radio</dd></div>
+      <div><dt>Site connection</dt><dd>Gigabit Ethernet</dd></div>
+    </dl></div>
+    <section class="wrap stripe">
+      <p class="kicker">Call routing</p><h2 id="gateway-path-title">How a call reaches Alice.</h2>
+      <ol class="process"><li><h3>A customer calls</h3><p>The mobile network delivers the call to a business SIM. Sharing one number across several lines depends on your carrier or phone system.</p></li><li><h3>The Gateway connects</h3><p>The radio carries the call while Ethernet links the unit to Credent Voice. Each radio is designed for one two-way conversation.</p></li><li><h3>Alice responds</h3><p>Alice asks what the customer needs. Emrys checks approved guidance. When an answer needs human review, a ticket can alert your team.</p></li></ol>
+    </section>
+    <section class="stripe soft">
+      <div class="wrap split"><div><p class="kicker">Channel connections</p><h2>Which messages use the Gateway?</h2></div>
+        <div class="facts"><h3><svg class="ico i-sms" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a4 4 0 0 1-4 4h-6l-6 4v-4a4 4 0 0 1-3-4V8a4 4 0 0 1 4-4h11a4 4 0 0 1 4 4ZM7 11h.4m4 0h.4m4 0h.4"/></svg> SMS</h3><p>The design routes each reply through the SIM that received the text, so a customer sees the same number. Carrier charges apply.</p>
+        <h3><svg class="ico i-globe" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0Zm-20 0h20M12 2Q3 12 12 22Q21 12 12 2"/></svg> WhatsApp and email</h3><p>These services connect over the internet. An email pilot can begin with an authorised Gmail account, without a Gateway.</p><a class="more" href="services.html#channels">Compare channels<svg class="ico i-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
       </div>
     </section>
-    <section class="gateway-specs" aria-label="Gateway design specifications"><dl class="wrap">
-      <div><dt>Radio design</dt><dd>5 SIM lines</dd></div>
-      <div><dt>Call target</dt><dd>1 call per radio</dd></div>
-      <div><dt>Site connection</dt><dd>Gigabit Ethernet</dd></div>
-    </dl></section>
-    <section class="section" aria-labelledby="gateway-path-title"><div class="wrap directory-layout">
-      <div class="section-intro"><p class="eyebrow">From dial tone to reply</p><h2 id="gateway-path-title">How a call travels.</h2></div>
-      <ol class="gateway-path">
-        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-phone"/></svg><div><h3>The customer dials</h3><p>A mobile network delivers the call to a business SIM. Sharing one public number across several lines depends on routing from the carrier or phone system.</p></div></li>
-        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-server"/></svg><div><h3>The Gateway carries the audio</h3><p>The on-site unit links the radio to the voice service over Ethernet. Each radio is designed to carry its own two-way conversation.</p></div></li>
-        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-conversation"/></svg><div><h3>The caller hears the reply</h3><p>The voice service can ask Credent for an approved business answer and speak it back on the same call. A support ticket can flag a request for the team.</p></div></li>
-      </ol>
-    </div></section>
-    <section class="section workspace-section" id="pilot-checks" aria-labelledby="checks-title"><div class="wrap directory-layout">
-      <div class="section-intro"><p class="eyebrow">Prototype validation</p><h2 id="checks-title">What a site pilot must prove.</h2>
-      <p class="section-copy">The software has handled simulated calls and SMS. The assembled hardware still needs testing with a carrier and real phones.</p>
-      <a class="button button-primary section-action" href="index.html#contact">Discuss a Gateway pilot</a></div>
-      <dl class="pilot-checks-list">
-        <div><dt>Two-way speech</dt><dd>Test an incoming and an outgoing call. Check that callers can hear the agent, interrupt a reply and get an answer to a follow-up question.</dd></div>
-        <div><dt>Five overlapping calls</dt><dd>Run all five lines together for 30 minutes and check call quality and temperature before offering that capacity.</dd></div>
-        <div><dt>Text delivery</dt><dd>Send a short text to a business SIM and confirm the reply arrives on the customer’s handset from the same line.</dd></div>
-      </dl>
-    </div></section>
+    <section class="stripe wrap split align-start" id="pilot-checks">
+      <div><p class="kicker">Pilot checklist</p><h2>Prove it on your network.</h2><p>The software has handled simulated calls and texts. Real carrier performance and handset delivery still need testing with the assembled hardware.</p></div>
+      <ul class="stack">
+        <li><h3>Site readiness</h3><p>Confirm mobile coverage, active SIM plans, stable power and an Ethernet connection to the internet.</p></li>
+        <li><h3>Two-way speech</h3><p>Test incoming and outgoing calls, interruptions, follow-up questions and audio clarity.</p></li>
+        <li><h3>Concurrent calls</h3><p>Run all five lines together for 30 minutes and check sound quality and temperature before offering that capacity.</p></li>
+        <li><h3>SMS delivery</h3><p>Check that the response reaches a real handset from the expected number.</p></li>
+      </ul>
+    </section>
+    <section id="contact" class="contact stripe">
+      <div class="wrap split">
+        <div><p class="kicker">Talk to us</p><h2>See what Credent Voice could do for your team.</h2></div>
+        <div><p>Tell us which questions take up the most time and how customers reach you. We’ll help you choose what to test first.</p>
+          <div class="actions"><a class="btn bright" href="https://wa.me/233257633623?text=Hello%20Credent%2C%20I%E2%80%99d%20like%20to%20discuss%20a%20Credent%20Gateway%20pilot%20for%20my%20organisation."><svg class="ico i-wa" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 17a10 10 0 1 1 3 3l-5 2Z M7.3 8.6q-.2-1.6 1-1.6h1l1 2.4-1 1.2q1 2.1 3.9 3.3l1.1-1.3 2.7 1.2q0 2.9-2.9 2.7-6.1-1.2-6.8-7.9Z"/></svg> WhatsApp us</a><a class="number" href="tel:+233240870067"><svg class="ico i-phone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5q0-2 2-2h3l2 5-2.5 2.5q2 4 6 6L16 14l5 2v3q0 2-2 2C11 21 3 13 3 5Z"/></svg> +233 240 870 067</a></div>
+        </div>
+      </div>
+    </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <a class="brand" href="index.html" aria-label="Credent Technologies home">
-        <img src="assets/voice-logo.svg" alt="" width="33" height="24">
-        <span>Credent <span class="brand-name-detail">Technologies</span></span>
-      </a>
-      <span>© Credent Technologies</span>
-      <nav class="footer-links" aria-label="Footer navigation">
+  <footer class="wrap">
+    <div class="footer-top"><a class="brand" href="index.html"><img src="assets/voice-logo.svg" alt="" width="46" height="34"><span>Credent <b>Technologies</b></span></a><nav aria-label="Footer"><a href="services.html">Services</a>
+        <a href="gateway.html" aria-current="page">Gateway</a>
+        <a href="banking.html">For banks</a>
         <a href="about.html">About us</a>
-        <a href="services.html">Services</a>
-        <a href="faqs.html">FAQs</a>
-        <a href="#top">Back to top</a>
-      </nav>
-    </div>
+        <a href="faqs.html">FAQs</a></nav></div>
+    <div class="byline"><span>© 2026 Credent Technologies · Ghana</span><a class="more" href="#top">Back to top<svg class="ico i-back" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4l-6 6m6-6 6 6"/></svg></a></div>
   </footer>
+
 </body>
 </html>
