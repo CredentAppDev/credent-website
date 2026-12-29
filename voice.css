@@ -114,7 +114,7 @@ nav .btn{min-height:44px;padding:0 21px;font-size:15px;margin-left:10px}
 .device{background:#f1f1f4;border:1px solid var(--line)}
 .device figcaption{display:flex;justify-content:space-between;align-items:center;background:white;padding:16px 21px;font-size:15px;font-weight:680}
 .device span{font-size:13px;font-weight:500;color:var(--body)}
-.process,.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%;list-style:none;padding:0;margin:48px 0 0;counter-reset:step}
+.process{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%;list-style:none;padding:0;margin:48px 0 0;counter-reset:step}
 .process li{counter-increment:step;padding:22px 0 4px;border-top:1px solid #cccedf}
 .process li:before{content:counter(step,decimal-leading-zero);display:block;color:var(--violet);font-size:16px;letter-spacing:-.02em;font-weight:620;margin-bottom:32px}
 .process p{font-size:16px}
@@ -165,9 +165,6 @@ html:has(dialog[open]){overflow:hidden}
 .review h3{margin:24px 0}
 .review dt{margin-top:18px}
 .review dd{color:var(--body)}
-.people img{width:100%;aspect-ratio:1/1.05;object-fit:cover;object-position:center 26%;border-radius:20px;margin-bottom:24px;background:#ebebf4}
-.people img[src*="adjei"]{object-position:center top}
-.people p{margin-top:6px}
 .partner{padding-block:45px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:24px}
 .partner h2{font-size:30px}
 .questions{padding-bottom:var(--space)}
@@ -241,7 +238,7 @@ details p{margin:0 0 24px;max-width:62ch}
  .channel-row{display:grid;grid-template-columns:1fr 1fr;padding-block:16px;margin:auto}
  .channel-row a{font-size:16px;justify-content:flex-start;padding-left:12%;gap:10px}
  .channel-row a .ico{width:22px;height:22px}
- .split,.process,.people,.service-list article,.faq-group{grid-template-columns:1fr;gap:32px}
+ .split,.process,.service-list article,.faq-group{grid-template-columns:1fr;gap:32px}
  h2{font-size:clamp(34px,8.9vw,45px);letter-spacing:-.05em}
  .kicker{margin-bottom:14px}
  .intro,.lead{font-size:17px}
@@ -252,7 +249,7 @@ details p{margin:0 0 24px;max-width:62ch}
  .conversation{padding:18px 14px}
  .chat-title small{font-size:11px}
  .question,.reply{font-size:15px;max-width:93%;line-height:1.44}
- .process,.people{margin-top:32px}
+ .process{margin-top:32px}
  .process li:before{margin-bottom:14px}
  .process li{padding-top:14px}
  .soft .hall{order:2}
@@ -266,9 +263,6 @@ details p{margin:0 0 24px;max-width:62ch}
  .service-list article{gap:15px}
  .service-list strong{margin-bottom:5px}
  .service-list{margin-block:28px}
- .people{gap:38px}
- .people img{margin-bottom:18px}
- .people article{max-width:420px}
  .partner img{width:146px}
  .contact .actions{align-items:flex-start;gap:14px}
  .contact .number{font-size:15px;margin-left:0}
@@ -313,3 +307,8 @@ details p{margin:0 0 24px;max-width:62ch}
 .film-script p+p{margin-top:16px}
 .film-script .actions{margin:0 0 24px}
 @media (scripting:none){.film-open,.voice-art{display:none}.hero-inner{grid-template-columns:1fr}.site-header{position:static}}
+
+.about .intro-head{padding-bottom:0}
+.emrys-preview img{border-radius:24px;display:block;width:100%;height:auto}
+.emrys-preview .kicker,.emrys-preview .more{color:#006249}
+@media(min-width:901px) and (max-width:1180px){.topbar nav{gap:clamp(12px,1.6vw,19px);font-size:14px}.topbar nav .btn{margin-left:0;padding-inline:14px}.topbar .brand{font-size:19px;gap:7px}}

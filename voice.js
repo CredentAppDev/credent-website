@@ -1,10 +1,11 @@
-// Keep previously shared links into the product and education sites working.
+// Direct old bookmarks to the closest current section.
 const legacySections = new Map([
   ["#hero", "#top"], ["#voice-engine", "#platform"],
   ["#about", "about.html"], ["#faqs", "faqs.html"], ["#vision", "about.html#vision"],
-  ["#founders", "about.html#leadership"], ["#leadership", "about.html#leadership"],
-  ...["divisions","testimonials","gallery","download","get-access","demo","instructor"]
-    .map(section => ["#" + section, "legacy.html#" + section])
+  ["#founders", "about.html"], ["#leadership", "about.html"],
+  ["#testimonials", "about.html#vision"],
+  ...["divisions","gallery","download","get-access","demo","instructor"]
+    .map(section => ["#" + section, "#top"])
 ]);
 function redirectLegacySection() {
   if (!document.body.classList.contains('index')) return;
