@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>Sulphur 3.0 for VS Code | Credent Technologies</title>
+<meta name="description" content="Watch a 52-second KiCad walkthrough, see a SOLIDWORKS part revision and explore code review in the Sulphur 3.0 extension for Visual Studio Code.">
+<link rel="canonical" href="https://credentgh.com/emrys/vscode.html">
+<meta property="og:url" content="https://credentgh.com/emrys/vscode.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Credent Technologies">
+<meta property="og:title" content="Sulphur 3.0 for VS Code | Credent Technologies">
+<meta property="og:description" content="Watch a 52-second KiCad walkthrough, see a SOLIDWORKS part revision and explore code review in the Sulphur 3.0 extension for Visual Studio Code.">
+<meta property="og:image" content="https://credentgh.com/emrys/vscode/camera-sync.jpg">
+<meta property="og:image:alt" content="Sulphur 3.0 in VS Code beside the Camera Sync board in KiCad’s 3D viewer.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="vscode/sulphur.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="vscode/video.css">
+
+<link rel="stylesheet" href="vscode/page.css">
+<script src="vscode/page.js" defer></script>
+</head>
+
+<body class="vs-page">
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast" id="top">
+ <a href="./index.html" class="brand" aria-label="Emrys home"><svg viewBox="5 7 28 26" fill="none" stroke="currentColor" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 10H18a10 10 0 0 0 0 20h10M10 20h14a5 5 0 0 0 0-10"/><path d="M15 20a5 5 0 0 0 5 5h10"/></svg>Emrys</a>
+ <nav aria-label="Main">
+  <a href="#walkthrough">Demo</a>
+  <a href="#workflows">Workflows</a>
+  <a href="./api.html">API Platform</a>
+  <a href="./support.html">Support</a>
+ </nav>
+ <a href="#access" class="action">Availability <span aria-hidden="true">↓</span></a>
+</header>
+<main id="main">
+ <section class="vs-intro" aria-labelledby="vs-heading">
+  <div class="vs-lead">
+   <p class="vs-flag"><img src="vscode/sulphur.svg" width="36" height="36" alt="">Private preview</p>
+   <h1 id="vs-heading">Sulphur 3.0<br><span>for VS Code</span></h1>
+   <p class="vs-deck">Review code, lay out a board in KiCad and edit SOLIDWORKS parts from Visual Studio Code.</p>
+   <div class="vs-links">
+    <a class="action" href="#walkthrough" data-watch><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M3 1.6v12.8L14 8z"/></svg>Watch demo <span>0:52</span></a>
+    <a href="#workflows">Explore the tools <span aria-hidden="true">↓</span></a>
+   </div>
+  </div>
+  <figure id="walkthrough">
+   <div class="vs-film">
+    <video controls playsinline preload="none" width="1920" height="1080" poster="vscode/camera-sync.jpg" src="vscode/camera-sync.mp4" aria-label="Camera Sync board from schematic to 3D in KiCad" aria-describedby="vs-description">
+     <a href="vscode/camera-sync.mp4">Open the Camera Sync video</a>
+    </video>
+    <button class="vs-start" type="button" hidden aria-label="Play the KiCad walkthrough"><svg viewBox="0 0 20 20" width="26" height="26" aria-hidden="true"><path d="M5 2.5v15L18 10z" fill="currentColor"/></svg></button>
+   </div>
+   <div class="vs-chapters" role="group" aria-label="Jump to a video chapter" hidden>
+    <button type="button" data-start="0"><span>0:00</span>Sign in</button>
+    <button type="button" data-start="9"><span>0:09</span>Layout</button>
+    <button type="button" data-start="20"><span>0:20</span>Check</button>
+    <button type="button" data-start="25"><span>0:25</span>Fix track</button>
+    <button type="button" data-start="37"><span>0:37</span>3D view</button>
+   </div>
+   <figcaption id="vs-description">Camera Sync in KiCad 10 · Staged walkthrough with scripted replies and real design checks. No audio.</figcaption>
+   <details class="vs-text">
+    <summary>Read the walkthrough</summary>
+    <p>After signing in with Google, the developer asks Sulphur to turn a schematic into a board for two cameras. The layout uses three connectors and two resistors. Twelve copper segments connect the pads.</p>
+    <p>KiCad flags one error. The ground track at connector J3 is 0.10 mm wide, below the project’s 0.20 mm minimum. The developer asks Sulphur to fix it. The track widens to 0.50 mm and the next check shows zero errors and zero unconnected pads.</p>
+    <p>The developer asks for a 3D view, then tilts the board to see all three sets of header pins. The closing frame announces the planned 20 February release.</p>
+   </details>
+   <p class="vs-fallback" role="status" hidden>Playback is unavailable here. <a href="vscode/camera-sync.mp4">Open the MP4 directly</a> or read the walkthrough above.</p>
+  </figure>
+ </section>
+ <section id="workflows" aria-labelledby="vs-tools">
+  <div class="vs-heading-row">
+   <h2 id="vs-tools">Inside the extension</h2>
+   <div class="vs-choices" role="group" aria-label="Choose a workflow" hidden>
+    <button type="button" aria-controls="vs-kicad" aria-pressed="true">KiCad</button>
+    <button type="button" aria-controls="vs-solidworks" aria-pressed="false">SOLIDWORKS</button>
+    <button type="button" aria-controls="vs-code" aria-pressed="false">Code</button>
+   </div>
+  </div>
+  <article class="vs-example" id="vs-kicad">
+   <img loading="lazy" width="1400" height="1080" src="vscode/pcb.png" alt="KiCad rendering of the Camera Sync board with two resistors and three connectors.">
+   <div>
+    <h3>Check a board in KiCad</h3>
+    <p>Start with a saved, single-sheet schematic and assigned through-hole footprints. Sulphur can draft a two-layer layout, check the routing and render the board in 3D.</p>
+    <p>On an existing board, inspect net widths, resize straight tracks or reposition a footprint. Moving a footprint leaves the copper in place, so review the routing afterwards.</p>
+    <a href="#walkthrough" data-watch="20">Watch the design check <span aria-hidden="true">↑</span></a>
+   </div>
+  </article>
+  <article class="vs-example" id="vs-solidworks">
+   <img loading="lazy" width="1200" height="860" src="vscode/plate.png" alt="SOLIDWORKS isometric view of the revised mounting plate with four corner holes.">
+   <div>
+    <h3>Resize a part in SOLIDWORKS</h3>
+    <p>In a local test, we changed this plate’s thickness from 3 mm to 5 mm. The extension rebuilt the part and we reopened the saved copy to confirm the new dimension.</p>
+    <p>Inspect a standalone part, edit a driving linear dimension in its active configuration and export a STEP file. Assemblies and drawings are outside the preview.</p>
+   </div>
+  </article>
+  <article class="vs-example" id="vs-code">
+   <figure class="vs-diff" aria-label="Illustrative JavaScript code review">
+    <figcaption>basket.js <span>Example diff</span></figcaption>
+    <pre><code>function sum(a, b) {
+<span class="vs-old">−  return a - b;</span><span class="vs-new">+  return a + b;</span>}</code></pre>
+   </figure>
+   <div>
+    <h3>Review a change in VS Code</h3>
+    <p>Ask about a selection, plan a change across files or inspect a proposed edit line by line. Here, the basket total was subtracting each item’s price.</p>
+    <p>Compare the diff before applying it. Approve an existing project task to run the tests, then follow the output in the terminal.</p>
+    <a href="./index.html#demo">Try the coding example in Emrys <span aria-hidden="true">→</span></a>
+   </div>
+  </article>
+ </section>
+ <section id="access" aria-labelledby="vs-availability">
+  <div><h2 id="vs-availability">Availability</h2><p>Planned release · <time datetime="2027-02-20">20 February 2027</time></p></div>
+  <div>
+   <p>Access is by invitation during the private preview. Public downloads and purchases are closed.</p>
+   <p>Invited users sign in with Google in desktop VS Code. On Windows, the engineering tools use a local installation of KiCad 10 or SOLIDWORKS. Review each action and choose <strong>Run once</strong>. Results go into a new folder alongside your original files.</p>
+   <p>Local tools work in a linked session while the model is offline. Natural-language requests need the model service. Review design limits, fit and electrical performance before fabrication.</p>
+   <a href="./api.html#enquiries">Contact the developer team <span aria-hidden="true">→</span></a>
+  </div>
+ </section>
+</main>
+<footer class="directory" id="footer">
+ <nav aria-label="Footer">
+  <section aria-labelledby="foot-api">
+   <h2 id="foot-api">API Platform</h2>
+   <a href="./api.html">Overview <span class="soon">Coming soon</span></a>
+   <a href="./vscode.html" aria-current="page">Sulphur for VS Code</a>
+   <a href="./index.html#evaluation">Model evaluations</a>
+   <a href="./api.html#enquiries">Developer enquiries</a>
+  </section>
+  <section aria-labelledby="foot-safety">
+   <h2 id="foot-safety">Safety</h2>
+   <a href="./index.html#safety">Safety overview</a>
+   <a href="./privacy.html#ai-security">AI security</a>
+   <a href="./privacy.html#storage">Data protection</a>
+   <a href="./support.html#report">Report a concern</a>
+  </section>
+  <section aria-labelledby="foot-terms">
+   <h2 id="foot-terms">Terms &amp; Policies</h2>
+   <a href="./terms.html">Terms of use</a>
+   <a href="./privacy.html">Privacy policy</a>
+   <a href="./privacy.html#ghana-law">Ghanaian law</a>
+   <a href="./delete-account.html">Delete account</a>
+  </section>
+  <section aria-labelledby="foot-support">
+   <h2 id="foot-support">Support</h2>
+   <a href="./support.html">Help centre</a>
+   <a href="./support.html#sign-in">Sign-in help</a>
+   <a href="./support.html#contact">Contact support</a>
+   <a href="https://wa.me/233257633623">WhatsApp <svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+  </section>
+  <section aria-labelledby="foot-company">
+   <h2 id="foot-company">Company</h2>
+   <a href="../about.html">About Credent <svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+   <a href="../about.html#principles">Our principles <svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+   <a href="../">Credent Voice <svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+   <a href="../about.html#contact">Contact us <svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+  </section>
+ </nav>
+ <div class="signature">
+  <a href="./index.html" class="brand" aria-label="Emrys home"><svg viewBox="5 7 28 26" fill="none" stroke="currentColor" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 10H18a10 10 0 0 0 0 20h10M10 20h14a5 5 0 0 0 0-10"/><path d="M15 20a5 5 0 0 0 5 5h10"/></svg>Emrys</a>
+  <small>© 2026 Credent Technologies Ltd</small>
+  <a class="to-top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></a>
+ </div>
+</footer>
+</body>
+</html>

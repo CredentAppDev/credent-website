@@ -18,7 +18,9 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/voice-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="voice.css?v=29-12">
+  <link rel="stylesheet" href="voice.css?v=31-12-vscode">
+<link rel="stylesheet" href="emrys/vscode/video.css">
+<script src="emrys/vscode/page.js" defer></script>
   <script src="voice.js?v=29-12" defer></script>
   <script src="voice-art.js" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Credent Technologies","url":"https://credentgh.com/","logo":"https://credentgh.com/assets/voice-logo.svg","telephone":"+233240870067","address":{"@type":"PostalAddress","addressCountry":"GH"}}</script>
@@ -148,11 +150,17 @@
       <div class="wrap split">
         <div><p class="kicker">Emrys</p>
           <h2 id="emrys-heading">Introducing Sulphur 3.0</h2>
-          <p>Meet the model behind Emrys, our AI assistant. Explore a briefing on Ghana’s electricity supply, run code written by Sulphur and see how it performed on 144 tasks.</p>
+          <p>Meet the model behind Emrys. In our VS Code preview, follow a KiCad board from its schematic through a track repair to a 3D view.</p>
           <p class="note">Planned release · <time datetime="2027-02-20">20 February 2027</time></p>
-          <a class="more" href="emrys/">Explore Emrys<svg class="ico i-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+          <div class="sulphur-links"><a class="more" href="emrys/vscode.html">Sulphur for VS Code<svg class="ico i-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><a class="more" href="emrys/">Explore Emrys<svg class="ico i-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
         </div>
-        <a href="emrys/" aria-label="Introducing Sulphur 3.0 in Emrys"><img loading="lazy" width="1672" height="941" src="emrys/volta.webp" alt="An orange sun over green hills and a winding river"></a>
+        <figure class="sulphur-film">
+          <div class="vs-film">
+      <video controls playsinline preload="none" width="1920" height="1080" poster="emrys/vscode/camera-sync.jpg" src="emrys/vscode/camera-sync.mp4" aria-label="Sulphur 3.0 for VS Code and KiCad. Silent staged walkthrough, 52 seconds."><a href="emrys/vscode/camera-sync.mp4">Open the KiCad demo</a></video>
+      <button class="vs-start" type="button" hidden aria-label="Play the KiCad walkthrough"><svg viewBox="0 0 20 20" width="26" height="26" aria-hidden="true"><path d="M5 2.5v15L18 10z" fill="currentColor"/></svg></button>
+     </div>
+          <figcaption>Staged KiCad demo · 52 seconds · <a href="emrys/vscode.html#walkthrough">Video chapters and text version</a></figcaption>
+        </figure>
       </div>
     </section>
     <section id="contact" class="contact stripe">

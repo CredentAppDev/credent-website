@@ -65,6 +65,9 @@ h3{font-size:28px}
 #access .action{margin-top:26px;font-size:15px}
 .byline{font:400 14px/1.5 var(--sans);border-top:1px solid var(--line);padding-top:26px;margin-top:64px;color:var(--dim)}
 .byline strong{color:var(--ink);font-weight:500}
+.editor-film{margin:24px 0}
+.editor-film figcaption{margin-top:12px}
+.editor-film figcaption a{text-decoration:underline;text-underline-offset:3px;color:var(--green)}
 /* Emrys site directory */
 .directory{margin-top:clamp(76px,8vw,136px);background:#050505;color:#f8f8f7;letter-spacing:-.02em}
 .directory nav,.signature{width:var(--outer);margin-inline:auto;display:grid}

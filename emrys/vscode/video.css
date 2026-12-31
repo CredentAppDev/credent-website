@@ -1,0 +1,7 @@
+.vs-film{position:relative;border-radius:13px;overflow:hidden;background:#12271f;box-shadow:0 12px 32px #183c2b12,0 0 0 1px #0a271924}
+.vs-film video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.vs-film video:focus-visible,.vs-start:focus-visible{outline:3px solid #de872d;outline-offset:-4px}
+.vs-start{position:absolute;inset:0;background:#05291e16;display:grid;place-items:center;width:100%;height:100%}
+.vs-start svg{box-sizing:content-box;border-radius:100%;padding:clamp(13px,1.55vw,25px);background:#113d32;color:#fcfbf8;box-shadow:0 0 0 1px #ffffff9c,0 5px 28px #051e1677}
+.vs-start:hover svg{background:#11654c}
+@media(max-width:620px){.vs-film{border-radius:8px}}

@@ -309,6 +309,9 @@ details p{margin:0 0 24px;max-width:62ch}
 @media (scripting:none){.film-open,.voice-art{display:none}.hero-inner{grid-template-columns:1fr}.site-header{position:static}}
 
 .about .intro-head{padding-bottom:0}
-.emrys-preview img{border-radius:24px;display:block;width:100%;height:auto}
+.emrys-preview .sulphur-film{min-width:0;margin:0}
+.sulphur-film figcaption{margin-top:12px;font-size:14px;line-height:1.55}
+.sulphur-film figcaption a{color:#006249;text-decoration:underline;text-underline-offset:3px}
+.sulphur-links{margin-top:26px;display:flex;gap:14px 24px;flex-wrap:wrap}
 .emrys-preview .kicker,.emrys-preview .more{color:#006249}
 @media(min-width:901px) and (max-width:1180px){.topbar nav{gap:clamp(12px,1.6vw,19px);font-size:14px}.topbar nav .btn{margin-left:0;padding-inline:14px}.topbar .brand{font-size:19px;gap:7px}}

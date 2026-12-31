@@ -17,7 +17,9 @@
 <meta property="og:image:alt" content="The Emrys landscape with green hills and a winding golden river.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=31-12-vscode">
+<link rel="stylesheet" href="vscode/video.css">
+<script src="vscode/page.js" defer></script>
 
 <script src="article.js" defer></script>
 <script src="example/copy.js" defer></script>
@@ -55,11 +57,12 @@
    <a href="#capabilities"><span>01</span>Research and writing</a>
    <a href="#presentations"><span>02</span>Presentations</a>
    <a href="#demo"><span>03</span>Coding</a>
-   <a href="#engineering"><span>04</span>Engineering</a>
-   <a href="#evaluation"><span>05</span>Evaluations</a>
-   <a href="#workspace"><span>06</span>Working together</a>
-   <a href="#safety"><span>07</span>Safety and limitations</a>
-   <a href="#access"><span>08</span>Availability</a></nav>
+   <a href="#vscode"><span>04</span>VS Code</a>
+   <a href="#engineering"><span>05</span>Engineering</a>
+   <a href="#evaluation"><span>06</span>Evaluations</a>
+   <a href="#workspace"><span>07</span>Working together</a>
+   <a href="#safety"><span>08</span>Safety and limitations</a>
+   <a href="#access"><span>09</span>Availability</a></nav>
   <a class="mobile-info" href="./privacy.html">Privacy policy</a>
  </details>
 </aside>
@@ -73,7 +76,7 @@
   <figure class="cover"><img width="1672" height="941" src="volta.webp" alt="A person on a ridge looks out across green hills and a winding golden river beneath an orange sun." fetchpriority="high"></figure>
   <div class="prose">
    <p><strong>We plan to release Emrys on <time datetime="2027-02-20">20 February 2027</time>.</strong> With Sulphur 3.0, you can ask Emrys to check a calculation, compare sources or help your team work through a problem in a shared project.</p>
-   <p>We tested Sulphur on work you can inspect for yourself. You can <a href="#presentations">view a briefing on Ghana’s electricity mix</a>, <a href="#demo">run its route calculation</a> and <a href="#evaluation">explore all 144 evaluation results</a>.</p>
+   <p>We tested Sulphur on work you can inspect for yourself. You can <a href="#presentations">view a briefing on Ghana’s electricity mix</a>, <a href="#demo">run its route calculation</a>, <a href="#vscode">watch the VS Code preview</a> and <a href="#evaluation">explore all 144 evaluation results</a>.</p>
    <section id="capabilities">
     <h2>Research and writing</h2>
     <p>What changed in Ghana’s electricity supply between 2024 and 2025? A useful answer needs more than a total. It needs to show which sources grew, what stayed the same and where the evidence runs out.</p>
@@ -132,6 +135,18 @@
   <dialog aria-labelledby="listing-title"><div class="dialog-bar"><h3 id="listing-title">Sulphur 3.0 · JavaScript</h3><button id="dismiss" type="button" aria-label="Close code">×</button></div><p>The function below runs in this page. It computes the minimum travel time to each point. Credent built the map and the controls around it.</p><pre tabindex="0"><code id="code"></code></pre></dialog>
     </figure>
     <p>The map and travel times are illustrative. The original function runs in your browser every time you change the conditions. You can open the code to see exactly how it works.</p>
+   </section>
+   <section id="vscode">
+    <h2>Sulphur 3.0 for VS Code</h2>
+    <p>In the Camera Sync project, one ground track is too narrow. Watch the developer build a layout from a schematic, find the error in KiCad and ask Sulphur to widen the track. The final check shows zero errors and zero unconnected pads.</p>
+    <figure class="editor-film">
+     <div class="vs-film">
+      <video controls playsinline preload="none" width="1920" height="1080" poster="vscode/camera-sync.jpg" src="vscode/camera-sync.mp4" aria-label="Sulphur 3.0 for VS Code and KiCad. Silent staged walkthrough, 52 seconds."><a href="vscode/camera-sync.mp4">Open the KiCad demo</a></video>
+      <button class="vs-start" type="button" hidden aria-label="Play the KiCad walkthrough"><svg viewBox="0 0 20 20" width="26" height="26" aria-hidden="true"><path d="M5 2.5v15L18 10z" fill="currentColor"/></svg></button>
+     </div>
+     <figcaption>Staged preview · 52 seconds · Scripted replies with real KiCad reports. <a href="./vscode.html#walkthrough">Video chapters and text version</a></figcaption>
+    </figure>
+    <p><a href="./vscode.html">Explore the VS Code extension</a> for code reviews, PCB layouts and SOLIDWORKS part edits. Access is currently by invitation.</p>
    </section>
    <section id="engineering">
     <h2>Engineering</h2>
@@ -219,6 +234,7 @@
   <section aria-labelledby="foot-api">
    <h2 id="foot-api">API Platform</h2>
    <a href="./api.html">Overview <span class="soon">Coming soon</span></a>
+   <a href="./vscode.html">Sulphur for VS Code</a>
    <a href="./index.html#evaluation">Model evaluations</a>
    <a href="./api.html#enquiries">Developer enquiries</a>
   </section>
