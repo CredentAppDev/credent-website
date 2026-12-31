@@ -11,14 +11,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,p
 .skip:focus{top:12px}
 ::selection{background:#f1dec0;color:#131512}
 .arrow{width:.98em;height:.98em;display:inline-block;vertical-align:-.1em;flex:none}
-.mast,footer{width:var(--outer);margin:auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px}
+.mast{width:var(--outer);margin:auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px}
 .mast{height:84px}
-.brand,.action,.mast nav,footer nav,.dateline,.print,.keys,.legend{display:flex;align-items:center}
+.brand,.action,.mast nav,.dateline,.print,.keys,.legend{display:flex;align-items:center}
 .brand{justify-self:start;font-size:28px;letter-spacing:-.056em;gap:8px;font-weight:640;line-height:1}
 .brand svg{width:31px;height:30px}
-.mast nav,footer nav{gap:clamp(18px,2.25vw,40px);font-size:14px;font-weight:480;letter-spacing:-.018em}
-.mast nav a,.meta a,footer a,.print{transition:color .18s}
-.mast nav a:is(:hover,[aria-current]),.meta a:hover,footer a:hover,.print:hover{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+.mast nav{gap:clamp(18px,2.25vw,40px);font-size:14px;font-weight:480;letter-spacing:-.018em}
+.mast nav a,.meta a,.directory a,.print{transition:color .18s}
+.mast nav a:is(:hover,[aria-current]),.meta a:hover,.print:hover{color:var(--green);text-decoration:underline;text-underline-offset:4px}
 .action{display:inline-flex;gap:10px;border-radius:100px;background:var(--ink);color:var(--paper);font:520 14px/1.25 var(--sans);letter-spacing:-.016em;padding:13px 20px;align-items:center;transition:background-color .2s}
 .mast .action{justify-self:end}
 .action:hover{background:var(--green)}
@@ -65,11 +65,51 @@ h3{font-size:28px}
 #access .action{margin-top:26px;font-size:15px}
 .byline{font:400 14px/1.5 var(--sans);border-top:1px solid var(--line);padding-top:26px;margin-top:64px;color:var(--dim)}
 .byline strong{color:var(--ink);font-weight:500}
-footer{margin-top:clamp(85px,10vw,160px);border-top:1px solid var(--line);padding:40px 0 54px}
-footer small{font-size:13px;color:var(--dim)}
-footer nav{justify-self:end}
-footer .brand{font-size:23px}
-footer .brand svg{width:25px}
+/* Emrys site directory */
+.directory{margin-top:clamp(76px,8vw,136px);background:#050505;color:#f8f8f7;letter-spacing:-.02em}
+.directory nav,.signature{width:var(--outer);margin-inline:auto;display:grid}
+.directory nav{grid-template-columns:1.14fr 1fr 1fr .94fr auto;gap:4vw;padding:clamp(48px,5vw,84px) 0 clamp(62px,6vw,96px)}
+.directory h2,.directory nav a{font:520 clamp(15px,1.12vw,18px)/1.36 var(--sans);letter-spacing:-.022em}
+.directory h2{font-weight:590;color:#a4a4a4;margin:0 0 15px}
+.directory nav a{display:block;width:fit-content;padding:10px 0}
+.directory .arrow{width:.84em;height:.84em;vertical-align:0;stroke-width:1.9}
+.directory a:hover{color:#b7efd6;text-decoration:underline;text-underline-offset:4px}
+.directory a:focus-visible{outline-color:#b7efd6;border-radius:3px}
+.directory nav a:has(.soon){display:flex;flex-wrap:wrap;align-items:center;gap:5px 10px}
+.soon{font:500 11px/1.5 var(--sans);white-space:nowrap;letter-spacing:0;border:1px solid #3a5249;color:#b7efd6;background:#10261d;border-radius:30px;padding:2px 9px}
+.signature{grid-template-columns:auto 1fr auto;align-items:center;gap:24px;border-top:1px solid #303030;padding:26px 0 max(32px,env(safe-area-inset-bottom))}
+.signature small{color:#aaa;font-size:13px}
+.signature .brand{font-size:24px}
+.signature .brand svg{width:26px;height:26px}
+.signature .to-top{display:grid;place-items:center;border:1px solid #434343;width:44px;height:44px;border-radius:50%;transition:background-color .18s}
+.signature .to-top:hover{background:#232323;color:#fff}
+.to-top svg{width:20px;height:20px}
+.dateline.upcoming{color:var(--green);gap:8px}
+.dateline.upcoming:before{content:"";background:currentColor;width:7px;height:7px;border-radius:50%}
+@media(max-width:1090px){
+ .directory nav{gap:2.2vw;grid-template-columns:1.28fr 1fr 1fr 1fr auto}
+ .directory h2,.directory nav a{font-size:14px}
+ .directory .soon{font-size:10px;padding-inline:6px}
+}
+@media(max-width:880px){
+ .directory nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px;padding:42px 0}
+ .directory h2,.directory nav a{font-size:16px}
+ .directory h2{margin-bottom:8px}
+ .directory nav a{min-height:44px;padding:11px 0}
+ .directory section:first-child{grid-column:1/-1;display:grid;grid-template-columns:inherit;column-gap:inherit}
+ .directory section:first-child h2{grid-column:1/-1}
+ .directory section:first-child a:first-of-type{grid-column:1/-1}
+ .directory .soon{font-size:11px;padding-inline:9px}
+}
+@media(max-width:520px){
+ .signature{grid-template-columns:1fr auto;gap:14px}
+ .signature small{grid-row:2;grid-column:1/-1}
+ .directory h2,.directory nav a{font-size:15px}
+}
+@media(max-width:390px){
+ .directory nav{column-gap:12px}
+ .directory h2,.directory nav a{font-size:14px}
+}
 .interactive,.signals,.results{margin:35px auto;font:400 16px/1.5 var(--sans);letter-spacing:-.015em}
 .caption,figcaption,.credits,.range-ends{font:400 13px/1.52 var(--sans);letter-spacing:-.006em;color:var(--dim)}
 .signals,.results{border-block:1px solid var(--line);padding:27px 0 22px}
@@ -188,11 +228,9 @@ body:has(dialog[open]){overflow:hidden}
  .policy .prose{margin-top:12px}
 }
 @media(max-width:810px){
- .mast,footer{display:flex;flex-wrap:wrap;justify-content:space-between}
+ .mast{display:flex;flex-wrap:wrap;justify-content:space-between}
  .mast{height:70px}
  .mast nav{display:none}
- footer{gap:22px}
- footer small{order:3;width:100%}
  .action{font-size:13px;padding:12px 16px}
  .mast .action{gap:6px}
  h1{font-size:clamp(43px,7vw,56px)}
@@ -235,9 +273,6 @@ body:has(dialog[open]){overflow:hidden}
  .legend,.keys{gap:13px;font-size:12px}
  #points{grid-template-columns:repeat(9,1fr)}
  #point-readout{font-size:14px}
- footer nav{gap:16px;font-size:13px}
- footer .brand{font-size:21px}
- footer .brand svg{width:24px}
 }
 @media(max-width:370px){
  :root{--outer:calc(100% - 32px)}
@@ -295,7 +330,7 @@ body:has(dialog[open]){overflow:hidden}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
 @media print{
  :root{--paper:white;--outer:100%}
- .mast nav,.mast .action,.rail,.meta,.select-metric,#replay,#inspect,#control,footer nav{display:none}
+ .mast nav,.mast .action,.rail,.meta,.select-metric,#replay,#inspect,#control,.directory{display:none}
  .article-grid{display:block}
  .cover,.reading{max-width:100%}
  .prose{font-size:12pt}.prose section{margin-top:28pt}
